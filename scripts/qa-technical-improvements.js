@@ -29,8 +29,11 @@ for (const locale of ['en','es','ca','fr']) {
   const list = schema['@graph'].find(n=>n['@type']==='ItemList');
   assert(list.itemListElement.length>20, 'Directory must expose useful existing routes');
   assert.equal(list.itemListElement.length,new Set(list.itemListElement.map(x=>x.url)).size);
+  const sdrShortlist = origin + '/guides/best-outsourced-sdr-companies/';
+  assert.equal(list.itemListElement.filter(item => item.url === sdrShortlist).length, locale === 'en' ? 1 : 0);
   for(const item of list.itemListElement) {
-    assert(!/pricing|cost|pay-per-meeting|best-|benchmark|agency-vs-software|b2b-seo-vs-ppc/.test(item.url), 'Held commercial subjects must stay out of new hub copy');
+    const englishShortlist = locale === 'en' && item.url === sdrShortlist;
+    assert(englishShortlist || !/pricing|cost|pay-per-meeting|best-|benchmark|agency-vs-software|b2b-seo-vs-ppc/.test(item.url), 'Held commercial subjects must stay out of new hub copy');
     assert(fs.existsSync(path.join(root,item.url.slice(origin.length+1),'index.html')));
     assert(html.includes(`href="${item.url.slice(origin.length)}"`));
   }

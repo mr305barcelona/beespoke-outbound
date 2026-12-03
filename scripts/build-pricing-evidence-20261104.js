@@ -76,7 +76,10 @@ function update(html, guide, doc, lang) {
   const hook = new RegExp('(<section\\b[^>]*id="'+guide.after+'"[^>]*>[\\s\\S]*?<\\/section>)');
   assert(hook.test(html),lang+guide.route);
   const navLink = '<a href="#'+anchor+'">'+esc(doc.label)+'</a>';
-  html=html.replace(hook,(_,before)=>before+render(doc))
+  const shortlistLink = lang === 'en' && guide.route === '/guides/outsourced-sdr-cost/'
+    ? '<p>With the full cost in view, <a href="/guides/best-outsourced-sdr-companies/">compare outsourced SDR companies</a> by staffing, campaign ownership and handoff.</p>'
+    : '';
+  html=html.replace(hook,(_,before)=>before+shortlistLink+render(doc))
     .replace(/(<aside class="toc">[\s\S]*?<\/div>)/,(_,before)=>before+navLink)
     .replace(/(<details class="mobile-toc">[\s\S]*?<nav\b[^>]*>)/,(_,before)=>before+navLink)
     .replace(/(<p class="meta">[\s\S]*?·\s*)[^<]+(<\/p>)/,(_,before,after)=>

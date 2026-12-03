@@ -34,7 +34,9 @@ for (const l of locales) {
     ['planning', [...['/downloads/beespoke-icp-scorecard/','/downloads/beespoke-outbound-campaign-brief/'].map((p,i) => ({url:prefix(l)+p,name:c.planning[i]})), {url:exampleRoutes[locales.indexOf(l)],name:exampleCopy[l].resourceLabel}]],
     ['channels', eligible.filter(p => p.path.startsWith('/services/')).map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))],
     ['roles', eligible.filter(p => p.path.startsWith('/compare/')).map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))],
-    ['execution', eligible.filter(p => p.path.startsWith('/guides/')).map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))],
+    ['execution', basePages.filter(p => p.path.startsWith('/guides/') && (
+      !held.test(p.path) || (l === 'en' && p.path === '/guides/best-outsourced-sdr-companies/')
+    )).map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))],
     ['industries', eligible.filter(p => p.path.startsWith('/industries/')).map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))],
     ['cases', eligible.filter(p => p.path.startsWith('/case-studies/')).map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))],
     ['methodology', eligible.filter(p => p.path === '/editorial-policy/').map(p => ({url:prefix(l)+p.path,name:titleFor(l,p)}))]
