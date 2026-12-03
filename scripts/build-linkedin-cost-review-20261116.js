@@ -14,6 +14,13 @@ for(const lang of ['en','es','ca','fr']){
  for(const [id,copy]of Object.entries(c.sections)){
   const old=sections.get(id);assert(old,id);const links=[...old.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>[^]*?<\/a>/g)].map(m=>m[0]);content=content.replace(old,old.match(/^<section\b[^>]*>/)[0]+'<h2>'+esc(copy.title)+'</h2>'+body(copy)+(links.length?'<p>'+links.join(' ')+'</p>':'')+'</section>');
  }
+ if (lang === 'en') {
+  const sectionId = 'compare-proposals-with-an-evidence-pack';
+  const evidenceSection = content.match(new RegExp('<section\\b[^>]*id="' + sectionId + '"[^>]*>[\\s\\S]*?</section>'));
+  assert(evidenceSection, 'Missing the LinkedIn cost guide evidence section');
+  const shortlistLink = '<p>Still choosing who to ask for a quote? <a href="/guides/best-linkedin-lead-generation-agencies/">Compare LinkedIn lead generation agencies by the work they handle</a>, then send each finalist the same brief.</p>';
+  content = content.replace(evidenceSection[0], evidenceSection[0].replace('</section>', shortlistLink + '</section>'));
+ }
  const brief=c.brief,oldBrief=sections.get('linkedin-quote-normalizer');assert.equal(brief.fields.length,7);content=content.replace(oldBrief,'<section class="original-tool" id="linkedin-quote-normalizer" tabindex="-1"><h2>'+esc(brief.title)+'</h2>'+paragraph(brief.intro)+'<details class="quote-brief"><summary>'+esc(brief.summary)+'</summary><dl class="brief-fields">'+brief.fields.map(([name,value])=>'<div><dt>'+esc(name)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl></details></section>');
  const billing=content.match(/<section\b[^>]*id="define-the-billing-event-before-signing"[^>]*>[^]*?<\/section>/)[0];content=content.replace(billing,billing+section('compare-the-same-mature-cohort',c.cohort));
  const own=content.match(/<section\b[^>]*id="beespoke-pricing-in-context"[^>]*>[^]*?<\/section>/)[0];content=content.replace(own,section('test-contribution-before-committing',c.economics)+own);

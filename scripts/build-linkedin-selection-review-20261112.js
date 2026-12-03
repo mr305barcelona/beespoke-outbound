@@ -1,6 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),asset=require('./asset-version');
 const root=path.resolve(__dirname,'..'),data=require('../data/linkedin-selection-review-20261112'),terms=require('../data/buyer-clarity-20261027').priceAnswers;
+const replyCoverage = require('../data/linkedin-shortlist-reply-coverage');
 const route='/guides/best-linkedin-lead-generation-agencies/',origin='https://outbound-lead-generation.com';
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const p=s=>'<p>'+e(s)+'</p>',ul=a=>'<ul>'+a.map(s=>'<li>'+e(s)+'</li>').join('')+'</ul>';
@@ -9,6 +10,7 @@ const section=(id,title,body)=>'<section id="'+id+'" tabindex="-1"><h2>'+e(title
 const fromTable=(id,c)=>section(id,c[0],table(c[0],c[1],c[2]));
 let sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const lang of ['en','es','ca','fr']){
+ const coverage = replyCoverage[lang];
  const c=lang==='en'?data.en:require('../data/linkedin-selection-review-'+lang+'-20261112');assert.deepEqual(Object.keys(c).sort(),Object.keys(data.en).sort());
  const prefix=lang==='en'?'':'/'+lang,file=path.join(root,(prefix+route).slice(1),'index.html');let h=fs.readFileSync(file,'utf8');assert(!h.includes('linkedin-selection-review.css'));
  const oldArticle=h.match(/<article>([\s\S]*?)<\/article>/)?.[1];assert(oldArticle);const ids=[...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
@@ -18,9 +20,16 @@ for(const lang of ['en','es','ca','fr']){
  shortlist=shortlist.replace(/<tbody>[\s\S]*?<\/tbody>/,body=>body.replace(/<tr>([\s\S]*?)<\/tr>/g,(all,inside)=>{const cells=[...inside.matchAll(/<(td|th)\b[^>]*>[\s\S]*?<\/\1>/g)].map(m=>m[0]);assert.equal(cells.length,3);cells[1]='<td>'+e(c.scope[row++])+'</td>';return '<tr>'+cells.join('')+'</tr>';}));assert.equal(row,7);
  shortlist=shortlist.replace(/(<h2>[\s\S]*?<\/h2>)[\s\S]*?(<div class="table-wrap")/,(_,a,z)=>a+p(c.historical)+z);
  // Remove any redundant sentence that describes the historical snapshot as current.
- shortlist=shortlist.replace(/<p>Current first-party positioning[\s\S]*?<\/p>/,'');
+ shortlist = shortlist.replace(
+   /(<p class="tool-note">)Current first-party positioning[^<]+(?=<a href="\/data\/linkedin-agency-review-2026-10-15.json">)/,
+   '$1'
+ );
+ shortlist = shortlist.replace('</section>', '<p><a href="#reply-coverage-test">' + e(coverage.coverageJump) + '</a>.</p></section>');
  let body=fromTable('selection-model',c.model)+shortlist+section('selection-fit',c.fit[0],ul(c.fit[1]))+section('sender-readiness',c.readiness[0],p(c.readiness[1]));
- body+=old.get('choose-the-linkedin-job-before-the-agency')+worked+fromTable('reply-tests',c.replies)+section('contact-coordination',c.coordination[0],p(c.coordination[1]))+fromTable('handoff-record',c.handoff)+(ctas[0]||'');
+ const replyTest = '<h3 id="reply-coverage-test">' + e(coverage.heading) + '</h3>' +
+   p(coverage.scenario) + ul([coverage.sendingOnly, coverage.managedReplies]) + p(coverage.decision);
+ body+=old.get('choose-the-linkedin-job-before-the-agency')+worked+
+   fromTable('reply-tests',c.replies).replace('</section>', replyTest + '</section>')+section('contact-coordination',c.coordination[0],p(c.coordination[1]))+fromTable('handoff-record',c.handoff)+(ctas[0]||'');
  body+=old.get('audit-platform-and-account-risk')+old.get('compare-personalization-and-reply-handling');
  body+=section('from-shortlist-to-scope',c.roles[0],table(c.roles[0],c.roles[1],c.roles[2])+'<label for="selection-brief">'+e(c.briefTitle)+'</label><textarea id="selection-brief" rows="12" readonly spellcheck="false">'+e(c.brief)+'</textarea>');
  body+=section('cohort-review',c.pilot[0],ul(c.pilot[1]));
@@ -44,15 +53,15 @@ for(const lang of ['en','es','ca','fr']){
  const token='<!--PRESERVED_WORKED_EXAMPLE-->';h=h.replace(worked,token);for(const [a,b]of Object.entries(fixes[lang]||{}))h=h.replaceAll(a,b);if(lang==='es')h=h.replaceAll('salida','finalización del contrato').replaceAll('Salida','Finalización del contrato');if(lang==='ca')h=h.replaceAll('sortida','finalització del contracte').replaceAll('Sortida','Finalització del contracte');h=h.replace(token,worked);
  const finalBody=h.match(/<article>([\s\S]*?)<\/article>/)[1];const faqPairs=[...faq.matchAll(/<details><summary>([^<]+)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map(m=>[m[1],m[2]]);assert.equal(faqPairs.length,7);
  const plain=s=>s.replace(/<[^>]*>/g,'').replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"').replaceAll('&lt;','<').replaceAll('&gt;','>');
- h=h.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,(_,raw)=>{const d=JSON.parse(raw),nodes=d['@graph']||[d];for(const n of nodes){if(['Article','WebPage','TechArticle'].includes(n['@type'])&&n.dateModified)n.dateModified=data.revision;if(n['@type']==='FAQPage')n.mainEntity=faqPairs.map(([q,a])=>({'@type':'Question',name:plain(q),acceptedAnswer:{'@type':'Answer',text:plain(a)}}));}return'<script type="application/ld+json">'+JSON.stringify(d).replace(/</g,'\\u003c')+'</script>';});
- h=h.replace(/<time datetime="2026-11-04">[^<]+<\/time>/,'<time datetime="'+data.date+'">'+e(c.updated)+'</time>');
+ h=h.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,(_,raw)=>{const d=JSON.parse(raw),nodes=d['@graph']||[d];for(const n of nodes){if(['Article','WebPage','TechArticle'].includes(n['@type'])&&n.dateModified)n.dateModified=replyCoverage.revision;if(n['@type']==='FAQPage')n.mainEntity=faqPairs.map(([q,a])=>({'@type':'Question',name:plain(q),acceptedAnswer:{'@type':'Answer',text:plain(a)}}));}return'<script type="application/ld+json">'+JSON.stringify(d).replace(/</g,'\\u003c')+'</script>';});
+ h=h.replace(/<time datetime="2026-11-04">[^<]+<\/time>/,'<time datetime="'+replyCoverage.date+'">'+e(coverage.updated)+'</time>');
  const toc=[...finalBody.matchAll(/<section\b[^>]*id="([^"]+)"[^>]*>[\s\S]*?<h2>([\s\S]*?)<\/h2>/g)].map(m=>'<a href="#'+m[1]+'">'+m[2]+'</a>').join('');
  h=h.replace(/(<details class="mobile-toc">[\s\S]*?<nav\b[^>]*>)[\s\S]*?(<\/nav>)/,(_,a,z)=>a+toc+z).replace(/(<aside class="toc">[\s\S]*?<\/div>)[\s\S]*?(<\/aside>)/,(_,a,z)=>a+toc+z);
- h=h.replace('<div class="hero-actions">','<div class="hero-actions"><a class="secondary" href="#selection-model">'+e(c.jump)+'</a>').replace('class="journal-article','class="journal-article linkedin-selection-review');
+ h=h.replace('<div class="hero-actions">','<div class="hero-actions"><a class="secondary" href="#linkedin-lead-generation-agency-shortlist">'+e(coverage.shortlistJump)+'</a>').replace('class="journal-article','class="journal-article linkedin-selection-review');
  h=h.replace(/<script src="\/agency-proposal-checklist\.js[^\"]*" defer><\/script>/g,'').replace(/<link rel="stylesheet" href="\/agency-proposal-checklist\.css[^\"]*">/g,'');
  h=h.replace('</head>','<link rel="stylesheet" href="'+asset('/agency-proposal-checklist.css')+'"><link rel="stylesheet" href="'+asset('/linkedin-selection-review.css')+'"></head>').replace('</body>','<script src="'+asset('/agency-proposal-checklist.js')+'" defer></script></body>');
  for(const id of ids)assert(h.includes('id="'+id+'"'),'Lost original anchor '+lang+' '+id);assert(h.includes(worked));assert(!h.includes('equipo de cuatro')&&!h.includes('equip de quatre')&&!h.includes('équipe de quatre'));
- assert(h.includes('datetime="'+data.date+'"'));fs.writeFileSync(file,h);
- const url=origin+prefix+route;let n=0;sitemap=sitemap.replace(/<url><loc>([^<]+)<\/loc><lastmod>[^<]+<\/lastmod><\/url>/g,(m,u)=>u===url?(n++,'<url><loc>'+url+'</loc><lastmod>'+data.date+'</lastmod></url>'):m);assert.equal(n,1);
+ assert(h.includes('datetime="'+replyCoverage.date+'"'));fs.writeFileSync(file,h);
+ const url=origin+prefix+route;let n=0;sitemap=sitemap.replace(/<url><loc>([^<]+)<\/loc><lastmod>[^<]+<\/lastmod><\/url>/g,(m,u)=>u===url?(n++,'<url><loc>'+url+'</loc><lastmod>'+replyCoverage.date+'</lastmod></url>'):m);assert.equal(n,1);
 }
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);console.log('Revised LinkedIn agency selection guidance in four languages; dated provider dataset and original fictional exercise preserved.');
