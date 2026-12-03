@@ -59,4 +59,18 @@ const decisions = [
   }
 ];
 
-module.exports = { revision, decisions };
+const relatedGuide = '/guides/best-b2b-lead-generation-agencies/';
+const relatedGuideLinks = [
+  {
+    route: '/services/b2b-lead-generation/',
+    before: '<h3>What Beespoke does differently</h3>',
+    paragraph: `<p>If you are comparing providers, use the <a href="${relatedGuide}">B2B lead generation agency shortlist</a> to match the work you need to the delivery model and give finalists the same brief.</p>`
+  },
+  {
+    route: '/services/outbound-lead-generation/',
+    before: '<h3>When Beespoke is not the right choice</h3>',
+    paragraph: `<p>If you already have proposals, use the <a href="${relatedGuide}">B2B lead generation agency comparison</a> to check who owns replies, what counts as a qualified handoff and what you keep at the end.</p>`
+  }
+];
+
+module.exports = { revision, decisions, relatedGuideLinks };

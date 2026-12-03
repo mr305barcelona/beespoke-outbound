@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const { revision, decisions } = require('../data/outbound-buyer-answers-20261203');
+const { revision, decisions, relatedGuideLinks } = require('../data/outbound-buyer-answers-20261203');
 function replaceOnce(source, oldText, newText, label) {
   const offset = source.indexOf(oldText);
   assert(offset >= 0 && source.indexOf(oldText, offset + oldText.length) === -1, label);
@@ -44,6 +44,14 @@ for (const { route, after, answer, opening, evidence, evidenceAnchor = "evidence
   assert(lastmod, `Missing sitemap revision for ${route}`);
   sitemap = sitemap.slice(0, start) + entry.replace(lastmod[0], `<lastmod>${revision}</lastmod>`) + sitemap.slice(start + entry.length);
   fs.writeFileSync(file, html);
+}
+
+for (const { route, before, paragraph } of relatedGuideLinks) {
+  const file = path.join(root, route.slice(1), 'index.html');
+  const html = fs.readFileSync(file, 'utf8');
+  if (!html.includes(paragraph + before)) {
+    fs.writeFileSync(file, replaceOnce(html, before, paragraph + before, `Related guide placement changed for ${route}`));
+  }
 }
 
 fs.writeFileSync(sitemapFile, sitemap);
