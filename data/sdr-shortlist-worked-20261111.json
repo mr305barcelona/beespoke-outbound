@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-11",
-  "revision": "2026-11-11T00:00:00+01:00",
+  "date": "2026-12-03",
+  "revision": "2026-12-03T00:00:00+01:00",
   "en": {
-    "updated": "Updated November 11, 2026",
+    "updated": "Updated December 3, 2026",
     "caption": "Provider positioning: dated source checks, not performance ratings",
     "providerNote": "The provider table preserves the October 15, 2026 review, except memoryBlue’s approved November 4 scope correction and Beespoke’s current November 11 service description. This article’s revision does not mean every supplier was reverified today. Confirm current delivery and terms in writing. The list is unpaid and unranked; Beespoke sells a competing service. Earlier selection references retain their August dates.",
     "archive": "Download the archived October 15 provider review (JSON) →",
@@ -145,7 +145,7 @@
     "exitText": "Inspect an export containing account identifiers, message versions, reply history and dispositions. Agree a review date, continuation evidence, cancellation notice and who can revoke access. Return to the decision if backup coverage or promised ownership cannot be demonstrated."
   },
   "es": {
-    "updated": "Actualizado el 11 de noviembre de 2026",
+    "updated": "Actualizado el 3 de diciembre de 2026",
     "caption": "Posicionamiento de proveedores: fechas de comprobación, sin valorar resultados",
     "providerNote": "La tabla conserva la revisión del 15 de octubre de 2026, salvo la corrección de memoryBlue aprobada el 4 de noviembre y la descripción actual de Beespoke del 11 de noviembre. Actualizar el artículo no significa haber vuelto a verificar hoy a todos los proveedores. Confirma por escrito el servicio y las condiciones actuales. La lista no es de pago ni establece un orden de calidad; Beespoke ofrece un servicio competidor. Las referencias anteriores conservan sus fechas de agosto.",
     "archive": "Descargar la revisión archivada del 15 de octubre (JSON) →",
@@ -398,7 +398,7 @@
     ]
   },
   "ca": {
-    "updated": "Actualitzat l’11 de novembre de 2026",
+    "updated": "Actualitzat el 3 de desembre de 2026",
     "caption": "Posicionament dels proveïdors: comprovacions datades, sense valorar resultats",
     "providerNote": "La taula conserva la revisió del 15 d’octubre de 2026, excepte la correcció de memoryBlue aprovada el 4 de novembre i la descripció actual de Beespoke de l’11 de novembre. La revisió de l’article no vol dir que avui s’hagin tornat a verificar tots els proveïdors. Confirma per escrit el servei i les condicions actuals. La llista no és de pagament ni estableix un ordre de qualitat; Beespoke ofereix un servei competidor. Les referències anteriors conserven les dates d’agost.",
     "archive": "Descarrega la revisió arxivada del 15 d’octubre (JSON) →",
@@ -651,7 +651,7 @@
     ]
   },
   "fr": {
-    "updated": "Mis à jour le 11 novembre 2026",
+    "updated": "Mis à jour le 3 décembre 2026",
     "caption": "Positionnement des prestataires : vérifications datées, sans évaluation des résultats",
     "providerNote": "Le tableau conserve la vérification du 15 octobre 2026, sauf la correction de memoryBlue approuvée le 4 novembre et la description actuelle de Beespoke du 11 novembre. La révision de cet article ne signifie pas que tous les prestataires ont été revérifiés aujourd’hui. Confirmez par écrit la prestation et les conditions actuelles. La liste est non rémunérée et sans classement ; Beespoke vend un service concurrent. Les références antérieures conservent leurs dates d’août.",
     "archive": "Télécharger la vérification archivée du 15 octobre (JSON) →",

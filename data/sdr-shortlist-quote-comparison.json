@@ -1,0 +1,65 @@
+{
+  "months": 3,
+  "clientHourlyRate": 75,
+  "fixed": { "monthly": 4000, "setup": 750, "tools": 450, "hours": 12, "perMeeting": 0 },
+  "variable": { "monthly": 2500, "setup": 750, "tools": 750, "hours": 36, "perMeeting": 225 },
+  "meetings": [0, 8, 12],
+  "copy": {
+    "en": {
+      "title": "Compare two quotes over the same 90 days",
+      "intro": "Give both finalists the same account segment, channels and list-approval process. Ask each for a sample first invoice and a sample final invoice, with setup, software, data and any cancellation fees shown separately. Value your team’s time at the same hourly rate for both.",
+      "fiction": "Fictional example",
+      "terms": "Both proposals cover the same outreach brief. One charges a fixed fee. The other charges a smaller retainer plus {fee} USD per held meeting that meets the agreed account, role and relevance criteria. The example uses three monthly bills and values client time at {rate} USD an hour.",
+      "caption": "Fictional 90-day outsourced SDR costs (USD)",
+      "columns": ["Cost or scenario", "Fixed fee", "Retainer plus meeting fee"],
+      "rows": ["Three monthly fees", "Setup", "Tools and data", "Client time"],
+      "time": "{cost} for {hours} hours",
+      "scenario": "Total for {count} held, qualified meetings",
+      "result": "The variable quote costs more starting at {threshold} billable meetings. With zero held, qualified meetings, you still incur the modeled cost and cost per qualifying meeting is undefined. These figures illustrate the contract math and make no forecast about either supplier.",
+      "reconciliationTitle": "Agree what earns the variable fee",
+      "reconciliation": "Reconcile a sample invoice against a sample CRM export before signing. Agree how it treats a reschedule, an attendee outside the approved roles and a meeting still pending at day 90. Set a date for the sales lead to accept or dispute each billed meeting and specify when the supplier issues any credit. At pilot review, compare the invoice with sales’ separate record of which conversations became accepted opportunities."
+    },
+    "es": {
+      "title": "Compara dos presupuestos para los mismos 90 días",
+      "intro": "Entrega a ambos finalistas el mismo segmento de cuentas, los mismos canales y el mismo proceso de aprobación de listas. Pide un ejemplo de la primera y de la última factura, con la puesta en marcha, el software, los datos y cualquier cargo por cancelación desglosados. Valora el tiempo de tu equipo a la misma tarifa por hora en ambos casos.",
+      "fiction": "Ejemplo ficticio",
+      "terms": "Las dos propuestas cubren el mismo trabajo de prospección. Una tiene una cuota fija. La otra cobra una cuota menor más {fee} USD por cada reunión que se celebre y cumpla los criterios acordados de empresa, perfil y pertinencia. El ejemplo utiliza tres facturas mensuales y valora el tiempo del cliente a {rate} USD por hora.",
+      "caption": "Costes ficticios de un servicio de SDR externo durante 90 días (USD)",
+      "columns": ["Coste o escenario", "Cuota fija", "Cuota más cargo por reunión"],
+      "rows": ["Tres cuotas mensuales", "Puesta en marcha", "Herramientas y datos", "Tiempo del cliente"],
+      "time": "{cost} por {hours} horas",
+      "scenario": "Total con {count} reuniones celebradas y cualificadas",
+      "result": "La propuesta variable sale más cara a partir de {threshold} reuniones facturables. Con cero reuniones celebradas y cualificadas, se incurre en el coste total estimado y el coste por reunión cualificada queda sin definir. Las cifras ilustran el cálculo del contrato y no pronostican el resultado de ningún proveedor.",
+      "reconciliationTitle": "Acordad qué reunión se factura",
+      "reconciliation": "Antes de firmar, coteja una factura de ejemplo con una exportación de muestra del CRM. Acordad cómo se trata una reunión reprogramada, un asistente fuera de los perfiles aprobados y una reunión que sigue pendiente al día 90. Fijad un plazo para que la persona responsable de ventas acepte o impugne cada cargo y cuándo emitirá el proveedor el abono correspondiente. Al revisar la prueba, contrastad la factura con el registro independiente de las conversaciones que ventas aceptó como oportunidades."
+    },
+    "ca": {
+      "title": "Compara dos pressupostos per als mateixos 90 dies",
+      "intro": "Dona als dos finalistes el mateix segment de comptes, els mateixos canals i el mateix procés d’aprovació de llistes. Demana un exemple de la primera i de l’última factura, amb la posada en marxa, el programari, les dades i qualsevol càrrec per cancel·lació desglossats. Valora el temps del teu equip amb la mateixa tarifa horària en tots dos casos.",
+      "fiction": "Exemple fictici",
+      "terms": "Les dues propostes cobreixen la mateixa feina de prospecció. Una té una quota fixa. L’altra cobra una quota més baixa i {fee} USD per cada reunió que es faci i compleixi els criteris acordats d’empresa, perfil i rellevància. L’exemple utilitza tres factures mensuals i valora el temps del client a {rate} USD l’hora.",
+      "caption": "Costos ficticis de 90 dies d’un servei d’SDR extern (USD)",
+      "columns": ["Cost o escenari", "Quota fixa", "Quota més càrrec per reunió"],
+      "rows": ["Tres quotes mensuals", "Posada en marxa", "Eines i dades", "Temps del client"],
+      "time": "{cost} per {hours} hores",
+      "scenario": "Total amb {count} reunions fetes i qualificades",
+      "result": "La proposta variable surt més cara a partir d’{threshold} reunions facturables. Si no es fa cap reunió qualificada, el cost total estimat es manté i no es pot calcular el cost per reunió qualificada. Les xifres il·lustren el càlcul del contracte i no pronostiquen els resultats de cap proveïdor.",
+      "reconciliationTitle": "Acordeu quina reunió es factura",
+      "reconciliation": "Abans de signar, confronta una factura d’exemple amb una exportació de mostra del CRM. Acordeu què passa amb una reunió reprogramada, una persona assistent que no compleix el perfil aprovat i una reunió encara pendent el dia 90. Fixeu un termini perquè la persona responsable de vendes accepti o impugni cada càrrec i quan el proveïdor emetrà l’abonament corresponent. A la revisió de la prova, compareu la factura amb el registre separat de les converses que vendes va acceptar com a oportunitats."
+    },
+    "fr": {
+      "title": "Comparez deux devis sur les mêmes 90 jours",
+      "intro": "Donnez aux deux finalistes le même segment de comptes, les mêmes canaux et le même processus de validation des listes. Demandez un exemple de la première et de la dernière facture, avec le détail du démarrage, des logiciels, des données et des éventuels frais de résiliation. Valorisez le temps de votre équipe au même taux horaire dans les deux cas.",
+      "fiction": "Exemple fictif",
+      "terms": "Les deux devis couvrent le même périmètre de prospection. L’un prévoit un forfait fixe. L’autre prévoit un forfait moins élevé, plus {fee} USD par rendez-vous effectivement tenu qui répond aux critères convenus de compte, de profil et de pertinence. L’exemple repose sur trois factures mensuelles et valorise le temps du client à {rate} USD de l’heure.",
+      "caption": "Coûts fictifs de 90 jours de SDR externalisé (USD)",
+      "columns": ["Coût ou scénario", "Forfait fixe", "Forfait plus frais par rendez-vous"],
+      "rows": ["Trois mensualités", "Démarrage", "Outils et données", "Temps du client"],
+      "time": "{cost} pour {hours} heures",
+      "scenario": "Total pour {count} rendez-vous tenus et qualifiés",
+      "result": "Le devis à part variable coûte plus cher à partir de {threshold} rendez-vous facturables. Avec zéro rendez-vous tenu et qualifié, le coût total estimé reste le même et le coût par rendez-vous qualifié ne peut pas être calculé. Ces chiffres illustrent le calcul du contrat et ne préjugent des résultats d’aucun prestataire.",
+      "reconciliationTitle": "Convenez des conditions de facturation d’un rendez-vous",
+      "reconciliation": "Avant de signer, rapprochez une facture type d’un exemple d’export du CRM. Convenez du traitement d’un rendez-vous reporté, d’un participant hors des profils acceptés et d’un rendez-vous toujours en attente au 90e jour. Fixez la date à laquelle le responsable commercial doit accepter ou contester chaque montant facturé et précisez quand le prestataire devra émettre un avoir. Lors du bilan du pilote, comparez la facture à la liste distincte des échanges que l’équipe commerciale a acceptés comme opportunités."
+    }
+  }
+}

@@ -1,9 +1,37 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),data=require('../data/sdr-shortlist-worked-20261111.json');
+const quote = require('../data/sdr-shortlist-quote-comparison.json');
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const p=s=>'<p>'+e(s)+'</p>',dl=rows=>'<dl class="shortlist-record">'+rows.map(([a,b])=>'<div><dt>'+e(a)+'</dt><dd>'+e(b)+'</dd></div>').join('')+'</dl>';
 const re=id=>new RegExp('(<section[^>]*id="'+id+'"[^>]*>)([\\s\\S]*?)(<\\/section>)');
+function quoteComparison(lang) {
+ const copy = quote.copy[lang], number = new Intl.NumberFormat(lang);
+ const amounts = (offer, meetings) => [
+   quote.months * offer.monthly, offer.setup, offer.tools, quote.clientHourlyRate * offer.hours, offer.perMeeting * meetings
+ ];
+ const total = (offer, meetings) => amounts(offer, meetings).reduce((sum, amount) => sum + amount, 0);
+ const threshold = Math.floor((total(quote.fixed, 0) - total(quote.variable, 0)) / (quote.variable.perMeeting - quote.fixed.perMeeting)) + 1;
+ const fill = (text, values) => text.replace(/\{(\w+)\}/g, (_, key) => {
+   assert(Object.hasOwn(values, key), 'Missing quote comparison variable: '+key);
+   return number.format(values[key]);
+ });
+ const row = (label, left, right) => '<tr><th scope="row">'+e(label)+'</th><td>'+e(left)+'</td><td>'+e(right)+'</td></tr>';
+ const hours = offer => fill(copy.time, {cost: amounts(offer, 0)[3], hours: offer.hours});
+ const fees = copy.rows.slice(0, 3).map((label, index) => row(
+   label, number.format(amounts(quote.fixed, 0)[index]), number.format(amounts(quote.variable, 0)[index])
+ )).join('') + row(copy.rows[3], hours(quote.fixed), hours(quote.variable));
+ const scenarios = quote.meetings.map(count => row(
+   fill(copy.scenario, {count}), number.format(total(quote.fixed, count)), number.format(total(quote.variable, count))
+ )).join('');
+ const caption = e(copy.caption);
+ const headings = copy.columns.map(heading => '<th scope="col">'+e(heading)+'</th>').join('');
+ return '<div id="compare-two-sdr-quotes"><h3>'+e(copy.title)+'</h3>'+p(copy.intro)+
+   '<p><strong>'+e(copy.fiction)+'.</strong> '+e(fill(copy.terms, {fee: quote.variable.perMeeting, rate: quote.clientHourlyRate}))+'</p>'+
+   '<div class="table-wrap" role="region" tabindex="0" aria-label="'+caption+'"><table><caption>'+caption+'</caption>'+
+   '<thead><tr>'+headings+'</tr></thead><tbody>'+fees+scenarios+'</tbody></table></div>'+
+   p(fill(copy.result, {threshold}))+'<h4>'+e(copy.reconciliationTitle)+'</h4>'+p(copy.reconciliation)+'</div>';
+}
 const gates={
  en:['Three checks before choosing finalists','Operating-model fit','The channels, capacity and client responsibilities match the work.','Inspectable execution','Research, messages, reply decisions and outcomes can be reviewed.','A workable exit','Ownership, exports, notice and access removal are clear.'],
  es:['Tres comprobaciones antes de elegir finalistas','Encaje del modelo','Canales, capacidad y responsabilidades del cliente cubren el trabajo.','Ejecución verificable','Se pueden revisar investigación, mensajes, decisiones sobre respuestas y resultados.','Finalización ordenada','Propiedad, exportaciones, preaviso y retirada de accesos están claros.'],
@@ -47,6 +75,14 @@ body.sdr-shortlist-review .inline-cta h2{font:600 1.1rem/1.5 Arial,Helvetica,san
 body.sdr-shortlist-review .inline-cta :is(p,span){color:#14212b;letter-spacing:normal;text-transform:none}
 body.sdr-shortlist-review .table-wrap:focus-visible{outline:3px solid #356781;outline-offset:3px}
 @media(max-width:650px){body.sdr-shortlist-review .meeting-evidence{grid-template-columns:1fr}body.sdr-shortlist-review .proposal-decision{padding:.9rem}}
+@media (max-width: 650px) {
+  #compare-two-sdr-quotes table { min-width: 0; width: 100%; table-layout: fixed; }
+  #compare-two-sdr-quotes :is(th, td) { padding: .6rem .35rem; overflow-wrap: anywhere; }
+  #compare-two-sdr-quotes thead th:nth-child(1) { width: 39%; }
+  #compare-two-sdr-quotes thead th:nth-child(2) { width: 27%; }
+  #compare-two-sdr-quotes thead th:nth-child(3) { width: 34%; }
+  #compare-two-sdr-quotes tbody tr:not(:nth-child(4)) td { white-space: nowrap; }
+}
 `;
 let sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const lang of ['en','es','ca','fr']){
@@ -67,6 +103,9 @@ for(const lang of ['en','es','ca','fr']){
  worked+='<div id="meeting-evidence"><h3>'+e(c.ledgerTitle)+'</h3>'+p(c.ledgerIntro)+'<div class="meeting-evidence">'+c.ledger.map(([id,created,record,classification])=>'<div><h4>'+e(id)+'</h4>'+dl([[c.ledgerLabels[0],created],[c.ledgerLabels[1],record],[c.ledgerLabels[2],classification]])+'</div>').join('')+'</div><div class="evidence-total"><strong>'+e(c.totalsTitle)+'</strong>'+p(c.totals)+'</div>'+p(c.ledgerLimit)+'</div><h3>'+e(c.routeTitle)+'</h3>'+p(c.routeIntro)+'<div class="text-links">'+c.links.map(([url,label])=>'<a href="'+prefix+url+'">'+e(label)+' →</a>').join('')+'</div>';
  assert(re('worked-example').test(h));h=h.replace(re('worked-example'),(_,a,b,z)=>a+worked+z);
  for(const[id,[title,paras,list]]of Object.entries(c.editorial||{}))h=h.replace(re(id),(_,a,b,z)=>{const links=b.match(/<div class="text-links">[\s\S]*?<\/div>/)?.[0]||'';return a+'<h2>'+e(title)+'</h2>'+paras.map(p).join('')+(list.length?'<ul>'+list.map(s=>'<li>'+e(s)+'</li>').join('')+'</ul>':'')+links+z;});
+ const quoteSection = re('normalize-scope-and-pricing');
+ assert(quoteSection.test(h), 'Missing quote comparison section in '+lang);
+ h=h.replace(quoteSection,(_,start,content,end)=>start+content+quoteComparison(lang)+end);
  h=h.replace(re('provider-links-and-disclosure'),(_,a,b,z)=>{let n=0;return a+b.replace(/<p>[\s\S]*?<\/p>/g,m=>n<2?p(disclosures[lang][n++]):m).replace(/(<a href="[^"#]*\/services\/outsourced-sdr\/"[^>]*>)[\s\S]*?(<\/a>)/,'$1'+e(c.serviceLabel)+'$2')+z;});
  h=h.replace(re('buyer-decision-guide'),(_,a,b,z)=>a+(c.checkRows?'<h2>'+e(c.checkTitle)+'</h2><ol>'+c.checkSteps.map(s=>'<li>'+e(s)+'</li>').join('')+'</ol><div class="table-wrap"><table><caption>'+e(c.checkTitle)+'</caption><thead><tr>'+c.checkHeads.map(s=>'<th scope="col">'+e(s)+'</th>').join('')+'</tr></thead><tbody>'+c.checkRows.map(([a,...rest])=>'<tr><th scope="row">'+e(a)+'</th>'+rest.map(s=>'<td>'+e(s)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':b.replace(/<h2>[\s\S]*?<\/h2>/,'<h2>'+e(c.checkTitle)+'</h2>'))+z);
  // Correct mistranslated labels without altering the named provider assertions.
