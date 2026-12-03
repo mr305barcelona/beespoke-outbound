@@ -1,13 +1,22 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),asset=require('./asset-version');
-const root=path.resolve(__dirname,'..'),base=require('../data/outbound-cost-review-20261113').en,route='/guides/outbound-lead-generation-cost/',date='2026-11-13';
+const {en:base,usBudgetRevision}=require('../data/outbound-cost-review-20261113');
+const root=path.resolve(__dirname,'..'),route='/guides/outbound-lead-generation-cost/',date='2026-11-13';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const p=s=>'<p>'+esc(s)+'</p>',section=(id,title,body,cls='')=>'<section id="'+id+'" tabindex="-1"'+(cls?' class="'+cls+'"':'')+'><h2>'+esc(title)+'</h2>'+body+'</section>';
+const benchmarkRoute = '/research/2026-b2b-outbound-pricing-benchmark/';
+const usBudgetEvidence =
+  '<h3>Use published prices to check what the fee buys</h3>' +
+  '<p>Beespoke’s <a href="'+benchmarkRoute+'#public-price-dataset">pricing benchmark records 39 published price points from 12 providers</a>, collected July 24, 2026. Some fees buy sender capacity, while others buy managed campaigns or a defined outcome. Compare entries with the same billing unit, channels and delivery responsibilities. The <a href="'+benchmarkRoute+'#october-source-recheck">October 15 source recheck</a> records which terms could still be verified, which had changed and which needed a quote. Use a written proposal for today’s price.</p>' +
+  '<h3>Set a limit on variable charges</h3>' +
+  '<p>Subtract committed fees, separate expenses and the time you’ve budgeted for your team from your 90-day spending limit. Divide the balance by the price per billable event and round down. In a separate fictional quote with a USD 9,000 budget, USD 8,600 already allocated and a USD 150 charge per billable event, there’s room for two events. If the contract bills for bookings, a no-show may use part of that budget. Confirm which event triggers the fee and get the spending cap and approval for overages in writing.</p>';
 const table=(title,heads,rows)=>'<div class="table-wrap" role="region" tabindex="0" aria-label="'+esc(title)+'"><table><caption>'+esc(title)+'</caption><thead><tr>'+heads.map(t=>'<th scope="col">'+esc(t)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([a,...b])=>'<tr><th scope="row">'+esc(a)+'</th>'+b.map(t=>'<td>'+esc(t)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 let sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const lang of ['en','es','ca','fr']){
  const c=lang==='en'?base:require('../data/outbound-cost-review-'+lang+'-20261113');assert.deepEqual(Object.keys(c).sort(),Object.keys(base).sort());
  const prefix=lang==='en'?'':'/'+lang,file=path.join(root,(prefix+route).slice(1),'index.html');let h=fs.readFileSync(file,'utf8');assert(!h.includes('outbound-cost-review.css'));
+ const revision=lang==='en'?usBudgetRevision:null;
+ const revisionDate=revision?.date || date;
  const oldBody=h.match(/<article>([\s\S]*?)<\/article>/)[1],oldIds=[...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);let body=oldBody;
  const oldSections=new Map([...body.matchAll(/<section\b[^>]*id="([^"]+)"[^>]*>[\s\S]*?<\/section>/g)].map(m=>[m[1],m[0]]));
  const retainedLinks=(id,exclude=[])=>{const links=[...(oldSections.get(id)||'').matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>[^]*?<\/a>/g)].filter(m=>!exclude.includes(m[1])).map(m=>m[0]);return links.length?'<p>'+links.join(' ')+'</p>':'';};
@@ -16,6 +25,7 @@ for(const lang of ['en','es','ca','fr']){
  // The target comparison owns its own anchors; use its canonical route, not a guessed fragment.
  budget=budget.replace('#software-comparison-calculator','');
  budget=budget.replace('</section>','<p><a href="'+prefix+'/downloads/beespoke-outbound-campaign-brief/">'+esc({en:'Prepare the campaign brief and acceptance criteria',es:'Prepara el brief y los criterios de aceptación',ca:'Prepara el brífing i els criteris d’acceptació',fr:'Préparer le brief et les critères d’acceptation'}[lang])+'</a></p></section>');
+ if(revision)budget=budget.replace('</section>',usBudgetEvidence+'</section>');
  if(oldSections.has('first-90-day-budget'))replace('first-90-day-budget',budget);else body=budget+body;
  const model=oldSections.get('how-outbound-agencies-charge-retainer-pay-per-meeting-or-hybrid');replace('how-outbound-agencies-charge-retainer-pay-per-meeting-or-hybrid',model.replace('</section>',p(c.modelNote)+'</section>'));
  const i=c.invoice,invoice=section('invoice-unit-check',i[0],p(i[1])+table(i[0],i[2],i[3])+p(i[4]));
@@ -31,7 +41,8 @@ for(const lang of ['en','es','ca','fr']){
  const scope=section('reply-handling-scope-check',c.replyTitle,p(c.replyText)+'<p><a href="'+prefix+'/services/cold-email-lead-generation/">'+esc({en:'See the managed cold-email service',es:'Consulta el servicio gestionado de cold email',ca:'Consulta el servei gestionat de correu en fred',fr:'Voir la prospection par e-mail gérée'}[lang])+'</a></p>'+retainedLinks('reply-handling-scope-check',[prefix+'/services/cold-email-lead-generation/']));
  if(oldSections.has('reply-handling-scope-check'))replace('reply-handling-scope-check',scope);else body=body.replace(oldSections.get('sources'),scope+oldSections.get('sources'));
  const faq=oldSections.get('frequently-asked-questions');replace('frequently-asked-questions',faq.replace('</section>',c.faqs.map(([q,a])=>'<details><summary>'+esc(q)+'</summary>'+p(a)+'</details>').join('')+'</section>'));
- const source=oldSections.get('sources');replace('sources',source.replace(/<p>[^]*?<\/p>/,p(c.sourceNote)));
+ const source=oldSections.get('sources');
+ replace('sources',source.replace(/<p>[^]*?<\/p>/,p(revision?.sourceNote || c.sourceNote)));
  // Native editorial corrections; do not alter the two preserved fictional worked sections.
  const protectedIds=['worked-quote-review','worked-example-the-cheaper-booking-can-cost-more','current-service-terms',...(lang==='fr'?['tarifs-actuels-et-benchmark']:[])];const protectedSections=protectedIds.map(id=>oldSections.get(id));for(let n=0;n<protectedIds.length;n++)body=body.replace(protectedSections[n],'<!--COST_PRESERVED_'+n+'-->');
  const fixes={en:{'lean, founder-led LinkedIn service':'founder-led cold email and/or LinkedIn service'},es:{'Antigüedad del comprador':'Nivel de responsabilidad del comprador','puestos de CRM':'licencias de CRM','la pipeline':'el embudo comercial','No envíe el volumen':'no el volumen de envíos','ofertas outbound vigentes':'ofertas outbound del estudio histórico','División50':'Division50'},ca:{'Antiguitat del comprador':'Nivell de responsabilitat del comprador','cost de la facturació':'cost de substituir personal','seients de CRM':'llicències de CRM','servei de LinkedIn encaixat':'servei gestionat de correu en fred i/o LinkedIn','retenció mensual':'quota mensual','Divisió50':'Division50'},fr:{'Ancienneté de l’acheteur':'Niveau de responsabilité de l’acheteur','Ancienneté de l’acheteur et taille du compte':'Niveau de responsabilité et taille du compte','coût du chiffre d’affaires':'coût du remplacement du personnel','sièges CRM':'licences CRM','le accompagnement':'l’accompagnement','un équipe':'une équipe','équipe multicanal dédié':'équipe multicanale dédiée','campagne gérée par la boutique':'campagne gérée par une agence spécialisée','Tenu des réunions':'Rendez-vous tenus','tarifs sortants':'tarifs de prospection','rétention mensuelle':'forfait mensuel'}};
@@ -43,16 +54,32 @@ for(const lang of ['en','es','ca','fr']){
  const oldConvert={en:'Convert monetary inputs to USD for the calculator',es:'Convierte los importes a USD para introducirlos en la calculadora',ca:'Converteix els imports a USD abans d’introduir-los',fr:'Convertissez les montants en USD pour le calculateur'};
  const newConvert={en:'Keep monetary inputs in one selected scenario currency for the calculator',es:'Usa una sola moneda seleccionada en todos los importes de la calculadora',ca:'Fes servir una sola moneda seleccionada en tots els imports de la calculadora',fr:'Utilisez une seule devise sélectionnée pour tous les montants du calculateur'};
  body=body.replaceAll(oldConvert[lang],newConvert[lang]);
- h=h.replace('<article>'+oldBody+'</article>','<article>'+body+'</article>').replace(/(<p class="answer">)[^]*?(<\/p>)/,(_,a,z)=>a+esc(c.answer)+z).replace('class="journal-article','class="journal-article cost-review');
- // Keep the established local title/H1/URL and provider source list, updating visible/schema dates together.
- h=h.replace(/<time datetime="2026-11-04">[^<]+<\/time>/,'<time datetime="'+date+'">'+esc(c.updated)+'</time>');
+ h=h.replace('<article>'+oldBody+'</article>','<article>'+body+'</article>').replace(/(<p class="answer">)[^]*?(<\/p>)/,(_,a,z)=>a+esc(revision?.answer || c.answer)+z).replace('class="journal-article','class="journal-article cost-review');
+ if(revision){
+  h=h.replace(/<title>[^<]+<\/title>/,'<title>'+esc(revision.title)+'</title>');
+  h=h.replace(/<h1>[^<]+<\/h1>/,'<h1>'+esc(revision.h1)+'</h1>');
+  h=h.replace(/(<meta (?:name|property)="(?:og:|twitter:)?(title|description)" content=")[^"]*"/g,(_,start,field)=>start+esc(revision[field])+'"');
+ }
+ h=h.replace(/<time datetime="2026-11-04">[^<]+<\/time>/,'<time datetime="'+revisionDate+'">'+esc(revision?.updated || c.updated)+'</time>');
  const plain=s=>s.replace(/<[^>]+>/g,'').replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"').replaceAll('&lt;','<').replaceAll('&gt;','>');
  const finalFaq=h.match(/<section\b[^>]*id="frequently-asked-questions"[^>]*>[^]*?<\/section>/)[0],pairs=[...finalFaq.matchAll(/<details><summary>([^]*?)<\/summary><p>([^]*?)<\/p><\/details>/g)].map(m=>[plain(m[1]),plain(m[2])]);assert.equal(pairs.length,7);
- h=h.replace(/<script type="application\/ld\+json">([^]*?)<\/script>/,(_,raw)=>{const d=JSON.parse(raw);for(const n of d['@graph']||[d]){if(['WebPage','Article','TechArticle'].includes(n['@type'])&&n.dateModified)n.dateModified=date+'T09:00:00Z';if(n['@type']==='FAQPage')n.mainEntity=pairs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}));}return'<script type="application/ld+json">'+JSON.stringify(d).replace(/</g,'\\u003c')+'</script>';});
+ h=h.replace(/<script type="application\/ld\+json">([^]*?)<\/script>/,(_,raw)=>{
+  const graph=JSON.parse(raw);
+  for(const node of graph['@graph']||[graph]){
+   if(['WebPage','Article','TechArticle'].includes(node['@type'])&&node.dateModified)node.dateModified=revisionDate+'T09:00:00Z';
+   if(node['@type']==='FAQPage')node.mainEntity=pairs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}));
+   if(revision&&node['@type']==='Article'){
+    node.name=revision.h1;
+    node.headline=revision.h1;
+    node.description=revision.description;
+   }
+  }
+  return '<script type="application/ld+json">'+JSON.stringify(graph).replace(/</g,'\\u003c')+'</script>';
+ });
  const finalBody=h.match(/<article>([^]*?)<\/article>/)[1];const toc=[...finalBody.matchAll(/<section\b[^>]*id="([^"]+)"[^>]*>[^]*?<h2>([^]*?)<\/h2>/g)].filter(m=>m[1]!=='current-service-terms').map(m=>'<a href="#'+m[1]+'">'+m[2]+'</a>').join('');
  h=h.replace(/(<details class="mobile-toc">[^]*?<nav\b[^>]*>)[^]*?(<\/nav>)/,(_,a,z)=>a+toc+z).replace(/(<aside class="toc">[^]*?<\/div>)[^]*?(<div class="toc-progress">)/,(_,a,z)=>a+toc+z);
  h=h.replace('</head>','<link rel="stylesheet" href="'+asset('/outbound-cost-review.css')+'"></head>').replace('</body>','<script src="'+asset('/outbound-cost-review.js')+'" defer></script></body>');
  for(const id of oldIds)assert(h.includes('id="'+id+'"'),'Lost original anchor '+lang+' '+id);for(const s of protectedSections)assert(h.includes(s.replaceAll(oldConvert[lang],newConvert[lang])),'Preserved example changed '+lang);assert(!h.includes('class="calculator"'));fs.writeFileSync(file,h);
- const url='https://outbound-lead-generation.com'+prefix+route;let n=0;sitemap=sitemap.replace(/<url><loc>([^<]+)<\/loc><lastmod>[^<]+<\/lastmod><\/url>/g,(m,u)=>u===url?(n++,'<url><loc>'+u+'</loc><lastmod>'+date+'</lastmod></url>'):m);assert.equal(n,1);
+ const url='https://outbound-lead-generation.com'+prefix+route;let n=0;sitemap=sitemap.replace(/<url><loc>([^<]+)<\/loc><lastmod>[^<]+<\/lastmod><\/url>/g,(m,u)=>u===url?(n++,'<url><loc>'+u+'</loc><lastmod>'+revisionDate+'</lastmod></url>'):m);assert.equal(n,1);
 }
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);console.log('Outbound-cost review built in four languages with scoped calculator and preserved original examples.');

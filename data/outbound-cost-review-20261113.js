@@ -1,4 +1,13 @@
 module.exports={
+ usBudgetRevision: {
+  date: '2026-12-03',
+  updated: 'Updated December 3, 2026',
+  title: 'Outbound Lead Generation Cost: 90-Day Budget Guide',
+  h1: 'How much does outbound lead generation cost?',
+  description: 'Budget 90 days of managed cold email or LinkedIn outreach. Compare retainers and per-meeting fees, check published prices, and calculate break-even.',
+  answer: 'Budget for service fees over the minimum contract term, plus setup, tools, data and your team’s time. Beespoke charges USD 1,500 per month for managed cold email and/or LinkedIn, with a three-month minimum of USD 4,500 in service fees and no per-meeting fee. The regional rates in Europe are EUR 1,500 per month and EUR 4,500 for three months. Third-party costs are separate unless included in writing.',
+  sourceNote: 'The three references below were collected on July 20, 2026. The linked outbound pricing benchmark records offers collected on July 24 and a separate October 15 source recheck. Beespoke sells the managed service described in this guide.'
+ },
  en:{
   answer:'Outbound agencies usually charge a retainer, a fee per defined meeting, or a hybrid. Compare the full commitment, included work and billing trigger before comparing prices. Beespoke manages cold email and/or LinkedIn for USD 1,500 per month, or EUR 1,500 per month in Europe, with a three-month minimum and no per-meeting fee. Third-party costs are separate unless the written scope includes them; cold calling is quoted separately.',
   own:'Beespoke’s managed cold email and/or LinkedIn service costs USD 1,500 per month, or EUR 1,500 per month in Europe, with a three-month minimum and no per-meeting fee. The minimum service commitment is therefore USD 4,500 or EUR 4,500 before separate third-party costs and any applicable taxes. These are regional prices, not currency conversions.',
