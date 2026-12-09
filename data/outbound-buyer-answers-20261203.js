@@ -19,7 +19,7 @@ const decisions = [
 <li><strong>Cold email.</strong> Start here when a buyer’s role and work address can be verified and you can explain the reason for reaching out in a short email.</li>
 <li><strong>Cold LinkedIn.</strong> Start here when the buyer is active there and the sender’s profile helps explain why the conversation makes sense.</li>
 <li><strong>Both.</strong> Use one contact list and reply history, choose the first channel for each buyer, and pause the other sequence once a conversation starts.</li>
-</ul><p>See what’s involved in <a href="/services/cold-email-lead-generation/">managed cold email</a> and <a href="/services/linkedin-lead-generation/">managed LinkedIn outreach</a> before you choose a channel.</p>`,
+</ul><p>See what’s involved in <a href="/services/cold-email-lead-generation/">managed cold email</a> and <a href="/services/linkedin-lead-generation/">managed LinkedIn outreach</a> before you choose a channel.</p><p>If you’ve chosen LinkedIn and need help running it, <a href="/guides/best-linkedin-lead-generation-agencies/">compare LinkedIn lead generation agencies</a> by who handles targeting, replies and qualification.</p>`,
     opening: [
       'Beespoke provides that focused outbound system through a senior four-person team; the broader B2B lead generation hub explains how it fits the complete acquisition decision.',
       'Beespoke manages cold email and LinkedIn outreach, with founder-led delivery. The broader B2B lead generation hub explains how outbound fits your acquisition plan.'

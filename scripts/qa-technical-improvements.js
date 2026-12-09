@@ -31,9 +31,15 @@ for (const locale of ['en','es','ca','fr']) {
   assert.equal(list.itemListElement.length,new Set(list.itemListElement.map(x=>x.url)).size);
   const sdrShortlist = origin + '/guides/best-outsourced-sdr-companies/';
   assert.equal(list.itemListElement.filter(item => item.url === sdrShortlist).length, locale === 'en' ? 1 : 0);
+  const linkedInGuideRoutes = ['best-linkedin-lead-generation-agencies','linkedin-lead-generation-agency-cost'];
+  const approvedLinkedInGuides = new Set(linkedInGuideRoutes.map(slug =>
+    origin + (locale === 'en' ? '' : '/' + locale) + '/guides/' + slug + '/'));
+  for (const url of approvedLinkedInGuides) {
+    assert.equal(list.itemListElement.filter(item => item.url === url).length, 1, 'Expected one approved LinkedIn guide link');
+  }
   for(const item of list.itemListElement) {
     const englishShortlist = locale === 'en' && item.url === sdrShortlist;
-    assert(englishShortlist || !/pricing|cost|pay-per-meeting|best-|benchmark|agency-vs-software|b2b-seo-vs-ppc/.test(item.url), 'Held commercial subjects must stay out of new hub copy');
+    assert(englishShortlist || approvedLinkedInGuides.has(item.url) || !/pricing|cost|pay-per-meeting|best-|benchmark|agency-vs-software|b2b-seo-vs-ppc/.test(item.url), 'Held commercial subjects must stay out of new hub copy');
     assert(fs.existsSync(path.join(root,item.url.slice(origin.length+1),'index.html')));
     assert(html.includes(`href="${item.url.slice(origin.length)}"`));
   }
