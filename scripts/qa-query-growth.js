@@ -1,3 +1,4 @@
+const speakerRevision=require('../data/speaker-release-metadata-20261222');
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -56,7 +57,7 @@ for (const url of targets) {
     const buyerConfig=require('../data/buyer-clarity-20261027').metadata[route];
     const localConfig=localeGrowth.pages[route]?{...localeGrowth.pages[route],...buyerConfig}:buyerConfig;
     const updated = route === targets[1] ? usBudgetRevision.updated : reviewedDate(route, updatedDates.get(url));
-    assert(html.includes(updated), `${file}: updated date missing`);
+    assert(html.includes(speakerRevision.labelFor(route,updated)), `${file}: updated date missing`);
     assert(html.includes('class="reading-progress"') || html.includes('id="reading-progress"'), `${file}: reading progress missing`);
     assert(!html.includes('name="robots" content="noindex'), `${file}: unexpected noindex`);
     if (locale !== "en") {
@@ -88,12 +89,12 @@ for (const url of rankingLeveragePaths) {
   const page = pages.find((candidate) => candidate.path === url);
   const english = fs.readFileSync(path.join(root, url, "index.html"), "utf8");
   const englishConfig = url === targets[1] ? usBudgetRevision :
-    url==='/guides/cold-email-agency/'?require('../data/agency-article-20261102/en'):{...(englishGrowth.config[url] || (url===broadGrowth.call?broadGrowth.callCopy.en:trafficGrowth.english[url])||{}),...(require('../data/buyer-clarity-20261027').metadata[url]||{})};
+    url==='/guides/cold-email-agency/'?{...require('../data/agency-article-20261102/en'),...speakerRevision.cold}:{...(englishGrowth.config[url] || (url===broadGrowth.call?broadGrowth.callCopy.en:trafficGrowth.english[url])||{}),...(require('../data/buyer-clarity-20261027').metadata[url]||{})};
   assert(english.includes(`<title>${escape(englishConfig?.title || page.title)}</title>`), `${url}: optimized English title missing`);
   assert(english.includes(`content="${escape(reviewedDescription(url, "en", englishConfig?.description || page.description))}"`), `${url}: optimized English description missing`);
   const updated = url === targets[1] || url === '/guides/cold-email-agency/'
     ? englishConfig.updated : reviewedDate(url, updatedDates.get(url));
-  assert(english.includes(updated), `${url}: ranking-leverage update date missing`);
+  assert(english.includes(speakerRevision.labelFor(url,updated)), `${url}: ranking-leverage update date missing`);
   for (const locale of Object.keys(localeIndex)) {
     const file = path.join(root, locale, url, "index.html");
     const html = fs.readFileSync(file, "utf8");
@@ -102,7 +103,7 @@ for (const url of rankingLeveragePaths) {
     const route=`/${locale}${url}`, localConfig=url==='/guides/cold-email-agency/'?require('../data/agency-article-20261102/'+locale):{...(url===broadGrowth.call?broadGrowth.callCopy[locale]:localeGrowth.pages[route]),...(require('../data/buyer-clarity-20261027').metadata[route]||{})};
     assert(html.includes(`<title>${escape(localConfig?.title || translated(page.title, locale))}</title>`), `${file}: optimized localized title missing`);
     assert(html.includes(`content="${escape(reviewedDescription(url, locale, localConfig?.description || translated(page.description, locale)))}"`), `${file}: optimized localized description missing`);
-    assert(html.includes((url==='/guides/cold-email-agency/'?require('../data/agency-article-20261102/'+locale).updated:reviewedDate(route,updatedDates.get(url)))), `${file}: localized ranking-leverage date missing`);
+    assert(html.includes(speakerRevision.labelFor(route,(url==='/guides/cold-email-agency/'?require('../data/agency-article-20261102/'+locale).updated:reviewedDate(route,updatedDates.get(url))))), `${file}: localized ranking-leverage date missing`);
   }
 }
 

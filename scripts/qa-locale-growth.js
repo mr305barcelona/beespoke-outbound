@@ -1,3 +1,4 @@
+const speakerRevision=require('../data/speaker-release-metadata-20261222');
 const {dateFor:reviewedDateFor,buyerDescription}=require('./reviewed-publication');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -21,7 +22,7 @@ for(const [route,priorCopy] of Object.entries(growth.pages)) {
   }
   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
   const page=graph.find(n=>n['@id']===origin+route+'#page');
-  assert.equal(page.inLanguage,copy.locale); assert(page.dateModified.startsWith(reviewedDateFor(route,growth.updated)));
+  assert.equal(page.inLanguage,copy.locale); assert(page.dateModified.startsWith(speakerRevision.dateFor(route,reviewedDateFor(route,growth.updated))));
   assert.equal(graph.filter(n=>n['@type']==='FAQPage').length,1);
   const faq=graph.find(n=>n['@type']==='FAQPage');
   assert.equal(faq.mainEntity.length,copy.faqs.length);
@@ -32,7 +33,7 @@ for(const [route,priorCopy] of Object.entries(growth.pages)) {
   assert.equal(new Set(ids).size,ids.length,`${route}: duplicate IDs`);
   for(const [,id] of html.matchAll(/href="#([^"]+)"/g))assert(ids.includes(id),`${route}: broken fragment ${id}`);
   for(const language of ['en','es','ca','fr','x-default'])assert(html.includes(`hreflang="${language}"`));
-  assert(html.includes(new Intl.DateTimeFormat(copy.locale==='fr'?'fr-FR':'es-ES',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(reviewedDateFor(route,growth.updated)+'T12:00:00Z'))));
+  assert(html.includes(new Intl.DateTimeFormat(copy.locale==='fr'?'fr-FR':'es-ES',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(speakerRevision.dateFor(route,reviewedDateFor(route,growth.updated))+'T12:00:00Z'))));
   assert(!html.includes('Updated October'));
   // Full-pipeline byte stability is checked for this release; later owner/editorial layers intentionally follow growth.apply.
 }

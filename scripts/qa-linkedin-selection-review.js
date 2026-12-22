@@ -1,12 +1,13 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{summarize}=require('../agency-proposal-checklist');
 const root=path.resolve(__dirname,'..'),route='guides/best-linkedin-lead-generation-agencies/index.html';
+const speakerRevision=require('../data/speaker-release-metadata-20261222');
 const replyCoverage = require('../data/linkedin-shortlist-reply-coverage');
 const de=s=>s.replace(/<[^>]+>/g,'').replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"').replaceAll('&lt;','<').replaceAll('&gt;','>');
 for(const lang of ['en','es','ca','fr']){
  const h=fs.readFileSync(path.join(root,lang==='en'?'':lang,route),'utf8'),c=lang==='en'?require('../data/linkedin-selection-review-20261112').en:require('../data/linkedin-selection-review-'+lang+'-20261112');
  assert.equal((h.match(/data-evidence-item /g)||[]).length,12);assert.equal((h.match(/data-critical="true"/g)||[]).length,4);assert.equal((h.match(/data-evidence-reset/g)||[]).length,1);
- assert(h.includes('class="selection-checklist"><summary>'));assert(h.includes('id="worked-example"'));assert(h.includes('id="selection-economics"'));assert(h.includes('id="contact-coordination"'));assert(h.includes('id="selection-brief"'));assert(h.includes('datetime="'+replyCoverage.date+'"'));assert.equal((h.match(/<h1>/g)||[]).length,1);
+ assert(h.includes('class="selection-checklist"><summary>'));assert(h.includes('id="worked-example"'));assert(h.includes('id="selection-economics"'));assert(h.includes('id="contact-coordination"'));assert(h.includes('id="selection-brief"'));assert(h.includes('datetime="'+speakerRevision.dateFor((lang==='en'?'':'/'+lang)+'/guides/best-linkedin-lead-generation-agencies/',replyCoverage.date)+'"'));assert.equal((h.match(/<h1>/g)||[]).length,1);
  assert(h.includes('<h3 id="reply-coverage-test">'+replyCoverage[lang].heading+'</h3>'));
  assert(h.includes('href="#reply-coverage-test"'));
  assert(h.includes('href="#linkedin-lead-generation-agency-shortlist">'+replyCoverage[lang].shortlistJump+'</a>'));

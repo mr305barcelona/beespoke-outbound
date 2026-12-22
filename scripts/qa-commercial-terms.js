@@ -1,3 +1,4 @@
+const speakerRevision=require('../data/speaker-release-metadata-20261222');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),facts=require('../data/beespoke-commercial-facts.json'),copy=require('../data/beespoke-commercial-copy.json');
 assert.deepEqual(facts.outbound.monthly,{USD:1500,EUR:1500});assert.deepEqual(facts.inbound.hourly,{USD:99,EUR:99});assert.equal(facts.outbound.minimumMonths,3);assert.equal(facts.inbound.minimumMonths,3);assert.equal(facts.inbound.minimumHoursPerWeek,10);assert.equal(facts.outbound.callingIncluded,false);assert.equal(facts.coldCalling.nativeCallersWouldBeHired,true);
@@ -47,7 +48,7 @@ for(const route of require('../data/owner-reviewed-routes-20261019.json')){
  const position=sitemap.indexOf('<loc>'+loc+'</loc>');if(position<0)continue;
  const reviewedDate=/^(?:\/(?:es|ca|fr))?\/guides\/how-to-choose-an-outbound-lead-generation-agency\/$/.test(route)?'2026-11-03':/^(?:\/(?:es|ca|fr))?\/guides\/cold-email-agency\/$/.test(route)?'2026-11-13':publication.dateFor(route,'');
  const expectedDate=route==='/guides/outbound-lead-generation-cost/'?usBudgetRevision.date:reviewedDate;
- assert(sitemap.slice(position,position+loc.length+80).includes('<lastmod>'+expectedDate+'</lastmod>'),route+': reviewed sitemap date mismatch');
+ assert(sitemap.slice(position,position+loc.length+80).includes('<lastmod>'+speakerRevision.dateFor(route,expectedDate)+'</lastmod>'),route+': reviewed sitemap date mismatch');
 }
 console.log('Reviewed sitemap dates agree with the scoped publication date.');
 

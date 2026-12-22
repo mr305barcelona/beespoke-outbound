@@ -1,0 +1,17 @@
+.speaker-review-statement{padding:18px 22px;background:#eeece2;border-left:2px solid #7c5431; margin:24px 0;}
+.speaker-review-statement p{margin-top:0;}
+.speaker-review-statement strong{color:#14212b;}
+.speaker-table {width:100%;border-collapse:collapse;line-height:1.55;font-size:14px;background:transparent;}
+.speaker-table th,.speaker-table td{padding:12px;border:1px solid #d4d5cc;text-align:left;vertical-align:top;}
+.speaker-table th{background:#eeece2;color:#14212b;}
+.speaker-resources {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.speaker-resources a{display:block;padding:18px;border:1px solid #d4d5cc; text-decoration:none;color:#14212b;}
+.speaker-resources a:hover{text-decoration:underline;text-underline-offset:5px;}
+.speaker-resources a strong{display:block;margin:4px 0 8px;font-size:16px;}
+.speaker-resources small{color:#535d63;}
+.speaker-faq details summary{cursor:pointer;padding:14px 0;border-bottom:1px solid #d4d5cc;font-size:17px}
+.speaker-faq details p{margin-top:10px;}
+.speaker-review-meta{font-size:13px!important;color:#535d63!important;}
+.speaker-minimal-price{padding:18px 20px;background:#eeece2;border:1px solid #d4d5cc;margin:16px 0 22px;}
+.speaker-minimal-price .price-line{font-family:Georgia,'Times New Roman',serif;color:#14212b!important;font-size:25px!important;margin:6px 0 8px;}
+@media(max-width:640px){.speaker-resources{grid-template-columns:1fr}.speaker-table thead{display:none}.speaker-table tr,.speaker-table td{display:block;width:100%}.speaker-table tr{border-top:1px solid #d4d5cc;padding:5px 0 12px}.speaker-table td{border:0;padding:7px 4px;line-height:1.55}.speaker-table td:before{display:block;font-weight:600;content:attr(data-label);font-size:12px;color:#535d63;letter-spacing:.02em}.speaker-table td:first-child{font-weight:600;font-size:17px}}
