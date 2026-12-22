@@ -72,12 +72,17 @@ for(const l of lang){
  }
  // Add three rows to each existing Resources page without touching global navigation.
  const resRoute=prefix+'/resources/';let h=read(resRoute);
- if(!h.includes('data-speaker-release="resource"')){
-  const rows=d.pages.map((p,i)=>'<li class="journal-resource-row" data-resource-group="execution" data-resource-topics="planning linkedin email" data-speaker-release="resource"><p class="journal-resource-type">'+escape(labels.speaker)+'</p><a class="journal-resource-link" href="'+prefix+p.route+'" aria-labelledby="resource-title-speaker-'+i+'"><div><h2 id="resource-title-speaker-'+i+'">'+escape(names[i])+'</h2><p>'+escape(p.description)+'</p></div><span class="journal-resource-action" aria-hidden="true">→</span></a></li>').join('');
-  assert(/<ul class="journal-resource-list" id="resource-list">[\s\S]*?<\/ul>/.test(h));
-  h=h.replace(/(<ul class="journal-resource-list" id="resource-list">[\s\S]*?)(<\/ul>)/,(_,a,b)=>a+rows+b);
-  h=h.replace(schemaRe,(_,raw)=>{const graph=JSON.parse(raw),items=graph['@graph'].find(n=>n['@type']==='ItemList');d.pages.forEach((p,i)=>items.itemListElement.push({'@type':'ListItem',position:items.itemListElement.length+1,url:site+prefix+p.route,name:names[i]}));return schemaText(graph);});
+ // Keep the four featured resources intact; surface the three speaker rows next.
+ h=h.replace(/<li class="journal-resource-row"[^>]*data-speaker-release="resource"[\s\S]*?<\/li>/g,'');
+ const actionLabels={en:['View service','Read guide','Read guide'],es:['Ver el servicio','Leer la guía','Leer la guía'],ca:['Veure el servei','Llegeix la guia','Llegeix la guia'],fr:['Voir le service','Lire le guide','Lire le guide']};
+ const rows=d.pages.map((p,i)=>'<li class="journal-resource-row" data-resource-group="execution" data-resource-topics="planning linkedin email speakers" data-speaker-release="resource"><p class="journal-resource-type">'+escape(labels.speaker)+'</p><a class="journal-resource-link" href="'+prefix+p.route+'" aria-labelledby="resource-title-speaker-'+i+'"><div><h2 id="resource-title-speaker-'+i+'">'+escape(names[i])+'</h2><p>'+escape(p.description)+'</p></div><span class="journal-resource-action" aria-hidden="true">'+actionLabels[l][i]+' →</span></a></li>').join('');
+ const listRe=/(<ul class="journal-resource-list" id="resource-list">(?:[\s\S]*?<\/li>){4})/;
+ assert(listRe.test(h));h=h.replace(listRe,(_,start)=>start+rows);
+ if(!h.includes('data-resource-filter="speakers"')){
+  const filterRe=/(<button type="button" data-resource-filter="planning"[^>]*>[^<]+<\/button>)/;
+  assert(filterRe.test(h));h=h.replace(filterRe,(_,button)=>button+'<button type="button" data-resource-filter="speakers" aria-pressed="false">'+escape(labels.speaker)+'</button>');
  }
+ h=h.replace(schemaRe,(_,raw)=>{const graph=JSON.parse(raw),items=graph['@graph'].find(n=>n['@type']==='ItemList');const urls=d.pages.map(p=>site+prefix+p.route);items.itemListElement=items.itemListElement.filter(x=>!urls.includes(x.url));items.itemListElement.splice(4,0,...d.pages.map((p,i)=>({'@type':'ListItem',url:urls[i],name:names[i]})));items.itemListElement.forEach((v,i)=>v.position=i+1);return schemaText(graph);});
  write(resRoute,updateDate(resRoute,h));
 }
 const edits={

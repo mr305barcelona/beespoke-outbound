@@ -22,7 +22,7 @@ for(const locale of languages)for(const [i,p]of data[locale].pages.entries()){
  const page=schema.find(x=>x['@id']===url+'#page');assert.equal(page.inLanguage,locale);assert.equal(page.url,url);
  assert(schema.some(x=>x['@type']===(i===0?'Service':'Article')));assert(!schema.some(x=>['Review','AggregateRating'].includes(x['@type'])));
  const faq=schema.find(x=>x['@type']==='FAQPage');if(i===0){assert(faq&&faq.mainEntity.length===6);const visible=[...h.matchAll(/<details><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map(m=>[decode(m[1]),decode(m[2])]);assert.deepEqual(visible,faq.mainEntity.map(x=>[x.name,x.acceptedAnswer.text]));}
- const hub=read(pfx(locale)+'/resources/');assert(hub.includes('href="'+r+'"'));const pricing=read(pfx(locale)+'/pricing/');assert(pricing.includes('href="'+pfx(locale)+'/services/speaker-marketing/"'));
+ const hub=read(pfx(locale)+'/resources/');assert(hub.includes('href="'+r+'"'));assert(hub.includes('data-resource-filter="speakers"'));const rows=[...hub.matchAll(/<li class="journal-resource-row"[\s\S]*?<\/li>/g)].map(m=>m[0]);assert(rows[4+i].includes('href="'+r+'"'));assert(rows[4+i].includes('data-resource-topics="planning linkedin email speakers"'));assert.equal(rows.filter(row=>row.includes('href="'+r+'"')).length,1);const pricing=read(pfx(locale)+'/pricing/');assert(pricing.includes('href="'+pfx(locale)+'/services/speaker-marketing/"'));
  if(i===2){assert(h.includes('class="speaker-table"'));assert.equal((h.match(/data-label="/g)||[]).length,20);}
  count++;
 }
