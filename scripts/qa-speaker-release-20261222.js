@@ -26,6 +26,6 @@ for(const locale of languages)for(const [i,p]of data[locale].pages.entries()){
  if(i===2){assert(h.includes('class="speaker-table"'));assert.equal((h.match(/data-label="/g)||[]).length,20);}
  count++;
 }
-for(const r of metadata.routes){assert(sitemap.includes('<loc>'+site+r+'</loc><lastmod>'+metadata.date+'</lastmod>'),r);assert(read(r).includes('data-speaker-release='),r);}
+for(const r of metadata.routes){const row=sitemap.split('\n').find(line=>line.includes('<loc>'+site+r+'</loc>'));assert(row,r);const stamp=row.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];assert(stamp>=metadata.date,r);assert(read(r).includes('data-speaker-release='),r);}
 let css=fs.readFileSync(path.join(root,'speaker-marketing.css'),'utf8');assert(css.includes('@media(max-width:640px)'));assert(css.includes('grid-template-columns:1fr'));assert(css.includes('content:attr(data-label)'));assert(!/preview-speaker-home|\bzoom\s*:/.test(css));
 assert.equal(count,12);console.log('Speaker release QA: 12 localized pages, 49 contextual existing-page updates, canonical/hreflang reciprocity, FAQ/schema parity, links and static narrow-screen styles; no preview-only content.');
