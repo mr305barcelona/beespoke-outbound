@@ -1,0 +1,366 @@
+{
+  "en": {
+    "labels": {
+      "category": "Commercial painting",
+      "service": "Commercial painting lead generation",
+      "cta": "Review my commercial painting territory",
+      "book": "Book a conversation",
+      "related": "Related resources",
+      "relatedEyebrow": "Continue researching",
+      "final": "Build a painting pipeline your crews can serve",
+      "finalLead": "Bring your territory, commercial services, estimator capacity and target project profile. We can assess whether targeted outbound is appropriate.",
+      "price": "Current scope and pricing",
+      "home": "Home",
+      "sections": "Article sections",
+      "serviceKind": "Industry service",
+      "view": "View service",
+      "outbound": "For commercial painting contractors, see how we research property accounts and qualify B2B sales conversations."
+    },
+    "page": {
+      "route": "/industries/commercial-painting-lead-generation/",
+      "title": "Commercial Painting Lead Generation & Appointment Setting | Beespoke",
+      "description": "Reach property and facilities buyers with researched B2B cold email and LinkedIn prospecting. Qualify painting conversations, not shared homeowner leads.",
+      "heading": "Commercial painting lead generation for contractors",
+      "eyebrow": "For established commercial and industrial painting contractors",
+      "lead": "Beespoke researches relevant commercial property accounts and business contacts within your service area, prepares personalized cold email and LinkedIn outreach, qualifies replies and hands agreed conversations to your sales or estimating team. We do not sell shared homeowner leads.",
+      "secondary": "See our qualification process",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "Who this is for",
+          "body": "<p>Our managed prospecting is designed for established commercial and industrial painting contractors with appropriate licensing and insurance, proven commercial work, a defined territory and an estimator and crews able to serve new opportunities. We agree the services you can actually deliver, such as planned repaints, tenant improvements, facility maintenance or specialist coatings.</p><p>We distinguish a local contractor from a multi-site operator. Residential-only companies, teams without estimating capacity and work outside your territory are not a fit. The campaign should reflect your minimum worthwhile project scope, availability and documented capabilities.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Who buys commercial painting services?",
+          "body": "<p>A property contact is not always the budget holder. We research who manages the building, approves suppliers and can authorize work, rather than treating a job title as proof.</p><ul><li><strong>Commercial property management:</strong> portfolio maintenance and tenant improvements; clarify whether the manager or asset owner controls the decision.</li><li><strong>Retail and hospitality facilities:</strong> regional or central operations teams coordinating openings, refurbishments and multi-site refreshes, where your crews can serve them.</li><li><strong>Industrial and warehouse facilities:</strong> site maintenance and operations, limited to your documented commercial or coatings capability.</li><li><strong>General contractors and fit-out firms:</strong> preconstruction, estimating or subcontractor managers responsible for supplier qualification and project bids.</li></ul><p>Published portfolio additions, site openings or refurbishment announcements give a reason to investigate the buying route. They do not prove a repaint is needed, a budget exists, or an incumbent painter is failing.</p>"
+        },
+        {
+          "id": "vendor-route",
+          "h": "Why reach buyers before a painting project is out to bid?",
+          "body": "<p>Commercial operators often have existing suppliers. A useful first conversation can establish how backup or approved vendors are considered, whether an estimator can discuss an upcoming project, or whether a maintenance review is timely. We do not imply that a prospect will replace its current contractor.</p><p>Actual buyer processes illustrate the opportunity. <a href=\"https://www.hometeampm.com/about/vendor-relations\">HomeTeam Property Management’s preferred-vendor program</a> explicitly includes painting services and says registration does not guarantee work. The <a href=\"https://www.alamedaca.gov/BUSINESS/Bid-on-City-Contracts/Request-for-Proposal-for-a-4-Year-On-Call-Painting-Maintenance\">City of Alameda’s historical painting maintenance RFP</a> describes a four-year on-call arrangement. The submission deadline has passed; it is a procurement example, not a live lead.</p><p>For public or institutional opportunities, the published procurement route governs. We never try to bypass a required registration or bid process. An introduction, supplier approval, invitation to bid and signed contract are different outcomes.</p>"
+        },
+        {
+          "id": "process",
+          "h": "How our commercial painting prospecting works",
+          "body": "<ol><li><strong>Define the campaign:</strong> agree service area, job types, minimum worthwhile project, crew and estimator capacity, exclusions and factual claims.</li><li><strong>Research:</strong> identify relevant commercial properties or portfolios and the people responsible for supplier decisions; record the source and uncertainty.</li><li><strong>Prepare outreach:</strong> develop personalized cold email and/or LinkedIn messages within the agreed channels and review them before launch.</li><li><strong>Manage replies:</strong> distinguish genuine interest, referrals, supplier registration, irrelevant contacts and opt-outs.</li><li><strong>Qualify and hand off:</strong> share the agreed next step and what the buyer actually stated. Your estimator assesses the site, quotes the work and handles the technical and safety decisions.</li><li><strong>Review outcomes:</strong> calibrate by territory, building type, fit and actual responses rather than list volume.</li></ol>"
+        },
+        {
+          "id": "qualification",
+          "h": "What counts as a qualified painting meeting?",
+          "body": "<p>We agree a scorecard covering the commercial property or portfolio, service-area fit, relevant work type, buyer’s role and purchasing route, stated timing or need, and explicit agreement to a worthwhile conversation or walkthrough. If information is unknown, it stays unknown.</p><ul><li>A contact record is not a qualified lead.</li><li>A referral or approved-vendor application is a distinct step, not a booked site visit.</li><li>A booked conversation is not automatically an attended, qualified meeting.</li><li>An estimate or proposal is not a contract or revenue.</li></ul><p>We exclude unsuitable properties, unsupported work and restricted buying routes and respect opt-outs. We do not guarantee meeting counts, contracts, a fixed timeline or revenue.</p>"
+        },
+        {
+          "id": "alternatives",
+          "h": "Managed B2B outreach versus shared painting leads",
+          "body": "<p>Referrals, inbound search, general contractor relationships and formal tender platforms can remain useful. A lead marketplace may distribute the same enquiry to several contractors; check its commercial fit, origin and duplication. A list of names is not evidence that a property needs painting.</p><p>Managed outbound is different: we research relevant accounts and start approved business conversations, including legitimate supplier-review opportunities before buyers request quotes. See our <a href=\"/services/b2b-appointment-setting/\">B2B appointment-setting service</a> and <a href=\"/pricing/\">current scope and pricing</a>.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Independent examples of commercial painting prospecting",
+          "body": "<p>Published industry examples illustrate why established contractors may use outsourced prospecting. Abstrakt’s <a href=\"https://www.abstraktmg.com/wp-content/uploads/2024/04/OutboundBDR-CaseStudy-AKPainting-031224.pdf\">A&amp;K Painting case study</a> reports 22 appointments and proposals worth more than $280,000, not closed revenue. FullFunnel’s <a href=\"https://www.fullfunnel.co/results/isp-painting-fullfunnel-flex-case-study\">ISP Painting case study</a> describes a national retail-backup-vendor approach using cold calling, reporting $250,000 in qualified pipeline in 45 days, not closed sales or email-only results.</p><p>Both are provider-reported historical examples, not audited outcomes, typical performance or Beespoke customer results. They establish the buying route, not a forecast. Before starting, consider estimator time, quote-to-win progression and contribution after delivery costs, rather than the number of contacts alone.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do you sell commercial painting contact lists?",
+          "answer": "No. We offer managed research, outreach and qualification, not a marketplace for shared consumer leads."
+        },
+        {
+          "question": "Can you help me get onto approved contractor lists?",
+          "answer": "We can identify the relevant purchasing route and seek an agreed conversation. The buyer controls approval, and formal applications and bids must follow their requirements."
+        },
+        {
+          "question": "Can you book painting walkthroughs?",
+          "answer": "When appropriate to the approved campaign offer, we can seek an agreed site review or discussion. Your team verifies feasibility and specifies and quotes the work; meeting counts are not guaranteed."
+        },
+        {
+          "question": "Which channels do you use?",
+          "answer": "Cold email and LinkedIn within the agreed scope. Calling, if suitable, is separately scoped and quoted."
+        },
+        {
+          "question": "Do you guarantee new painting contracts?",
+          "answer": "No. Buyer timing, purchasing processes, project fit, response rates and delivery capacity vary. A qualified discussion does not guarantee an estimate, contract or revenue."
+        },
+        {
+          "question": "How much does commercial painting lead generation cost?",
+          "answer": "See current scope and pricing and discuss your territory, services, tools and minimum commitment. Actual cost per won contract depends on measured results."
+        }
+      ]
+    }
+  },
+  "es": {
+    "labels": {
+      "category": "Pintura comercial",
+      "service": "Captación de clientes para empresas de pintura comercial",
+      "cta": "Revisar mi zona de pintura comercial",
+      "book": "Reservar una conversación",
+      "related": "Recursos relacionados",
+      "relatedEyebrow": "Sigue investigando",
+      "final": "Desarrolla una cartera comercial que tu equipo pueda atender",
+      "finalLead": "Cuéntanos tu zona, servicios comerciales, capacidad para presupuestar y tipo de proyecto objetivo. Podemos valorar si la prospección dirigida encaja.",
+      "price": "Alcance y precios actuales",
+      "home": "Inicio",
+      "sections": "Secciones del artículo",
+      "serviceKind": "Servicio sectorial",
+      "view": "Ver servicio",
+      "outbound": "Para empresas de pintura comercial: descubre cómo investigamos cuentas inmobiliarias y cualificamos conversaciones B2B."
+    },
+    "page": {
+      "route": "/industries/commercial-painting-lead-generation/",
+      "title": "Captación de clientes para empresas de pintura comercial | Beespoke",
+      "description": "Llega a gestores inmobiliarios y de instalaciones con prospección B2B por correo y LinkedIn. Cualificamos conversaciones, no contactos residenciales compartidos.",
+      "heading": "Captación de clientes para empresas de pintura comercial",
+      "eyebrow": "Para empresas consolidadas de pintura comercial e industrial",
+      "lead": "Beespoke investiga inmuebles comerciales y contactos profesionales relevantes en tu zona de servicio, prepara prospección personalizada por correo electrónico en frío y LinkedIn, cualifica las respuestas y traslada las conversaciones acordadas a tu equipo comercial o de presupuestos. No vendemos contactos residenciales compartidos.",
+      "secondary": "Ver nuestro proceso de cualificación",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "A quién va dirigido",
+          "body": "<p>Nuestra prospección gestionada está pensada para empresas consolidadas de pintura comercial e industrial con las licencias y seguros correspondientes, experiencia demostrable, una zona definida y equipos capaces de atender nuevas oportunidades y preparar presupuestos. Acordamos qué servicios puedes prestar realmente: repintados planificados, acondicionamiento de locales, mantenimiento o revestimientos especializados.</p><p>Diferenciamos una empresa local de otra con capacidad para atender múltiples ubicaciones. No encajan las empresas exclusivamente residenciales, sin capacidad para presupuestar o con trabajos fuera de su zona. La campaña debe respetar el alcance mínimo de proyecto que te interesa, tu disponibilidad y tus capacidades acreditadas.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "¿Quién contrata servicios de pintura comercial?",
+          "body": "<p>El contacto de un inmueble no siempre controla el presupuesto. Investigamos quién gestiona el edificio, aprueba proveedores y puede autorizar los trabajos, sin considerar el cargo como prueba suficiente.</p><ul><li><strong>Gestoras de inmuebles comerciales:</strong> mantenimiento de carteras y acondicionamiento para inquilinos; aclarar quién decide, el gestor o el propietario.</li><li><strong>Instalaciones de comercios y hoteles:</strong> equipos regionales o centrales de operaciones que coordinan aperturas, reformas y actuaciones en varias ubicaciones que tu equipo pueda atender.</li><li><strong>Instalaciones industriales y almacenes:</strong> mantenimiento y operaciones, dentro de tu capacidad acreditada en pintura comercial o revestimientos.</li><li><strong>Contratistas generales y empresas de acondicionamiento:</strong> responsables de preconstrucción, presupuestos o subcontratación que gestionan la homologación y las ofertas.</li></ul><p>Las incorporaciones públicas a una cartera, las aperturas o los anuncios de reforma justifican investigar el proceso de compra. No demuestran que haga falta repintar, exista presupuesto o falle el proveedor actual.</p>"
+        },
+        {
+          "id": "vendor-route",
+          "h": "¿Por qué contactar antes de que un proyecto salga a licitación?",
+          "body": "<p>Los operadores comerciales suelen tener proveedores habituales. Una primera conversación útil puede aclarar cómo se evalúan proveedores alternativos o homologados, si procede hablar de un próximo proyecto o cuándo se revisará el mantenimiento. No insinuamos que el comprador vaya a sustituir a su proveedor actual.</p><p>Los procesos reales ilustran la oportunidad. El <a href=\"https://www.hometeampm.com/about/vendor-relations\">programa de proveedores preferentes de HomeTeam Property Management</a> incluye servicios de pintura y aclara que registrarse no garantiza trabajo. La <a href=\"https://www.alamedaca.gov/BUSINESS/Bid-on-City-Contracts/Request-for-Proposal-for-a-4-Year-On-Call-Painting-Maintenance\">licitación histórica de mantenimiento de pintura de la ciudad de Alameda</a> describe un contrato de cuatro años bajo demanda. Su plazo ya ha vencido: es un ejemplo de contratación, no una oportunidad activa.</p><p>En contratación pública o institucional rige el procedimiento publicado. Nunca intentamos eludir un registro o una licitación obligatorios. Una presentación, la homologación de un proveedor, una invitación a ofertar y un contrato firmado son resultados distintos.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Cómo funciona nuestra prospección de pintura comercial",
+          "body": "<ol><li><strong>Definir la campaña:</strong> acordamos zona, tipos de trabajo, proyecto mínimo de interés, capacidad, exclusiones y afirmaciones verificables.</li><li><strong>Investigar:</strong> identificamos inmuebles o carteras comerciales y responsables de proveedores, registrando fuentes e incertidumbres.</li><li><strong>Preparar los contactos:</strong> redactamos mensajes personalizados por correo en frío y/o LinkedIn en los canales acordados y los revisamos antes del lanzamiento.</li><li><strong>Gestionar respuestas:</strong> distinguimos interés, derivaciones, registros de proveedores, contactos no pertinentes y solicitudes de baja.</li><li><strong>Cualificar y trasladar:</strong> compartimos el siguiente paso acordado y lo que realmente ha dicho el comprador. Tu equipo visita el inmueble, presupuesta y decide cuestiones técnicas y de seguridad.</li><li><strong>Revisar resultados:</strong> ajustamos por zona, inmueble, encaje y respuestas reales, no por volumen de la lista.</li></ol>"
+        },
+        {
+          "id": "qualification",
+          "h": "¿Qué consideramos una reunión de pintura cualificada?",
+          "body": "<p>Acordamos criterios sobre el inmueble o cartera, la zona, el tipo de trabajo, la función del comprador y su proceso de compra, las necesidades o plazos expresados y el acuerdo explícito para una conversación o visita pertinente. Lo desconocido se registra como tal.</p><ul><li>Un contacto no es una oportunidad cualificada.</li><li>Una derivación o solicitud de homologación es otro paso, no una visita reservada.</li><li>Una reunión reservada no implica que se celebre ni que esté cualificada.</li><li>Un presupuesto o una propuesta no es un contrato ni un ingreso.</li></ul><p>Excluimos inmuebles sin encaje, trabajos sin capacidad acreditada y procesos restringidos; respetamos las bajas. No garantizamos cantidades de reuniones, contratos, plazos fijos ni ingresos.</p>"
+        },
+        {
+          "id": "alternatives",
+          "h": "Prospección B2B gestionada frente a contactos compartidos",
+          "body": "<p>Las recomendaciones, las búsquedas orgánicas, las relaciones con contratistas generales y los portales de licitación pueden seguir siendo útiles. Un mercado de contactos puede distribuir una consulta a varias empresas; comprueba el origen, el encaje comercial y la duplicación. Una lista no demuestra que un inmueble necesite pintura.</p><p>La prospección gestionada investiga cuentas relevantes e inicia conversaciones profesionales aprobadas, incluida la revisión de proveedores antes de pedir presupuestos. Consulta nuestro <a href=\"/es/services/b2b-appointment-setting/\">servicio de concertación de reuniones B2B</a> y el <a href=\"/es/pricing/\">alcance y los precios actuales</a>.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Ejemplos independientes de prospección para pintura comercial",
+          "body": "<p>El <a href=\"https://www.abstraktmg.com/wp-content/uploads/2024/04/OutboundBDR-CaseStudy-AKPainting-031224.pdf\">caso publicado por Abstrakt sobre A&amp;K Painting</a> informa de 22 reuniones y propuestas por más de 280.000 USD, no ingresos cerrados. El <a href=\"https://www.fullfunnel.co/results/isp-painting-fullfunnel-flex-case-study\">caso de ISP Painting publicado por FullFunnel</a> describe una estrategia de proveedor alternativo para cadenas comerciales nacionales mediante llamadas en frío, con 250.000 USD en oportunidades cualificadas en 45 días, no ventas cerradas ni resultados exclusivos del correo electrónico.</p><p>Son ejemplos históricos declarados por los proveedores, no resultados auditados, típicos ni de clientes de Beespoke. Demuestran un proceso de compra, no una previsión. Antes de empezar, valora el tiempo de presupuestación, la conversión de ofertas y la contribución tras los costes de ejecución, no solo el número de contactos.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Vendéis listas de contactos de pintura comercial?",
+          "answer": "No. Ofrecemos investigación, prospección y cualificación gestionadas, no un mercado de contactos residenciales compartidos."
+        },
+        {
+          "question": "¿Podéis ayudarme a entrar en listas de contratistas homologados?",
+          "answer": "Podemos identificar el proceso de compra y buscar una conversación acordada. El comprador controla la homologación y las ofertas deben respetar sus requisitos."
+        },
+        {
+          "question": "¿Podéis concertar visitas de pintura?",
+          "answer": "Si encaja en la oferta aprobada, podemos buscar una conversación o visita acordada. Tu equipo verifica la viabilidad y presupuesta el trabajo; no garantizamos un número de reuniones."
+        },
+        {
+          "question": "¿Qué canales utilizáis?",
+          "answer": "Correo electrónico en frío y LinkedIn dentro del alcance acordado. Las llamadas, cuando procedan, se definen y presupuestan por separado."
+        },
+        {
+          "question": "¿Garantizáis nuevos contratos de pintura?",
+          "answer": "No. Los plazos, procesos de compra, encaje, respuestas y capacidad varían. Una conversación cualificada no garantiza presupuesto, contrato ni ingresos."
+        },
+        {
+          "question": "¿Cuánto cuesta captar clientes de pintura comercial?",
+          "answer": "Consulta el alcance y los precios actuales y hablemos de zona, servicios, herramientas y compromiso mínimo. El coste real por contrato ganado depende de resultados medidos."
+        }
+      ]
+    }
+  },
+  "ca": {
+    "labels": {
+      "category": "Pintura comercial",
+      "service": "Captació de clients per a empreses de pintura comercial",
+      "cta": "Revisar la meva zona de pintura comercial",
+      "book": "Reservar una conversa",
+      "related": "Recursos relacionats",
+      "relatedEyebrow": "Continua investigant",
+      "final": "Desenvolupa una cartera comercial que el teu equip pugui atendre",
+      "finalLead": "Explica’ns la zona, els serveis comercials, la capacitat de preparar pressupostos i el tipus de projecte objectiu. Podem valorar si la prospecció dirigida hi encaixa.",
+      "price": "Abast i preus actuals",
+      "home": "Inici",
+      "sections": "Seccions de l’article",
+      "serviceKind": "Servei sectorial",
+      "view": "Veure el servei",
+      "outbound": "Per a empreses de pintura comercial: descobreix com investiguem comptes immobiliaris i qualifiquem converses B2B."
+    },
+    "page": {
+      "route": "/industries/commercial-painting-lead-generation/",
+      "title": "Captació de clients per a empreses de pintura comercial | Beespoke",
+      "description": "Arriba als gestors immobiliaris i d’instal·lacions amb prospecció B2B per correu i LinkedIn. Qualifiquem converses, no venem contactes residencials compartits.",
+      "heading": "Captació de clients per a empreses de pintura comercial",
+      "eyebrow": "Per a empreses consolidades de pintura comercial i industrial",
+      "lead": "Beespoke investiga immobles comercials i contactes professionals rellevants dins la teva zona de servei, prepara prospecció personalitzada per correu electrònic en fred i LinkedIn, qualifica les respostes i trasllada les converses acordades al teu equip comercial o de pressupostos. No venem contactes residencials compartits.",
+      "secondary": "Veure el nostre procés de qualificació",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "A qui s’adreça",
+          "body": "<p>La nostra prospecció gestionada s’adreça a empreses consolidades de pintura comercial i industrial amb les llicències i assegurances corresponents, experiència demostrable, una zona definida i equips amb capacitat per atendre noves oportunitats i preparar pressupostos. Acordem els serveis que realment pots oferir: repintats planificats, condicionament de locals, manteniment o revestiments especialitzats.</p><p>Diferenciem una empresa local d’una que pot atendre diverses ubicacions. No hi encaixen les empreses exclusivament residencials, sense capacitat per fer pressupostos o amb treballs fora de la seva zona. La campanya ha de respectar l’abast mínim de projecte que t’interessa, la teva disponibilitat i les capacitats acreditades.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Qui contracta serveis de pintura comercial?",
+          "body": "<p>El contacte d’un immoble no sempre controla el pressupost. Investiguem qui gestiona l’edifici, aprova proveïdors i pot autoritzar les feines, sense considerar el càrrec una prova suficient.</p><ul><li><strong>Gestores d’immobles comercials:</strong> manteniment de carteres i condicionament per a llogaters; aclarir si la decisió correspon al gestor o al propietari.</li><li><strong>Instal·lacions comercials i hoteleres:</strong> equips regionals o centrals d’operacions que coordinen obertures, reformes i actuacions en diverses ubicacions que el teu equip pugui atendre.</li><li><strong>Instal·lacions industrials i magatzems:</strong> manteniment i operacions, dins la teva capacitat acreditada en pintura comercial o revestiments.</li><li><strong>Contractistes generals i empreses de condicionament:</strong> responsables de pressupostos, preconstrucció i subcontractació que gestionen l’homologació i les ofertes.</li></ul><p>Les incorporacions públiques a una cartera, les obertures o els anuncis de reforma justifiquen investigar el procés de compra. No demostren que calgui repintar, que hi hagi pressupost ni que falli el proveïdor actual.</p>"
+        },
+        {
+          "id": "vendor-route",
+          "h": "Per què contactar abans que un projecte de pintura surti a concurs?",
+          "body": "<p>Els operadors comercials solen tenir proveïdors habituals. Una primera conversa útil pot aclarir com s’avaluen proveïdors alternatius o homologats, si convé parlar d’un projecte proper o quan es revisarà el manteniment. No insinuem que el comprador substitueixi el proveïdor actual.</p><p>Els processos reals il·lustren l’oportunitat. El <a href=\"https://www.hometeampm.com/about/vendor-relations\">programa de proveïdors preferents de HomeTeam Property Management</a> inclou serveis de pintura i aclareix que registrar-s’hi no garanteix feina. La <a href=\"https://www.alamedaca.gov/BUSINESS/Bid-on-City-Contracts/Request-for-Proposal-for-a-4-Year-On-Call-Painting-Maintenance\">licitació històrica de manteniment de pintura de la ciutat d’Alameda</a> descriu un contracte de quatre anys sota demanda. El termini ha vençut: és un exemple de contractació, no una oportunitat activa.</p><p>En contractació pública o institucional regeix el procediment publicat. Mai intentem eludir un registre o una licitació obligatòria. Una presentació, l’homologació, una invitació a presentar oferta i un contracte signat són resultats diferents.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Com funciona la nostra prospecció de pintura comercial",
+          "body": "<ol><li><strong>Definir la campanya:</strong> acordem zona, tipus de feina, projecte mínim d’interès, capacitat, exclusions i afirmacions verificables.</li><li><strong>Investigar:</strong> identifiquem immobles o carteres rellevants i responsables de proveïdors; registrem fonts i incerteses.</li><li><strong>Preparar el contacte:</strong> redactem missatges personalitzats per correu en fred i/o LinkedIn en els canals acordats i els revisem abans de llançar-los.</li><li><strong>Gestionar respostes:</strong> distingim interès, derivacions, registres de proveïdors, contactes no pertinents i sol·licituds de baixa.</li><li><strong>Qualificar i traslladar:</strong> compartim el pas següent acordat i què ha dit realment el comprador. El teu equip visita l’immoble, prepara el pressupost i decideix les qüestions tècniques i de seguretat.</li><li><strong>Revisar resultats:</strong> ajustem per zona, tipus d’immoble, encaix i respostes reals, no pel volum de la llista.</li></ol>"
+        },
+        {
+          "id": "qualification",
+          "h": "Què considerem una reunió de pintura qualificada?",
+          "body": "<p>Acordem criteris sobre l’immoble o cartera, la zona, el tipus de feina, el paper del comprador i el procés de compra, els terminis o necessitats expressats i l’acord explícit per a una conversa o visita pertinent. El que no sabem queda registrat com a desconegut.</p><ul><li>Un contacte no és una oportunitat qualificada.</li><li>Una derivació o sol·licitud d’homologació és un altre pas, no una visita reservada.</li><li>Una reunió reservada no implica que se celebri ni que estigui qualificada.</li><li>Un pressupost o una proposta no és un contracte ni un ingrés.</li></ul><p>Excloem immobles sense encaix, feines sense capacitat acreditada i processos restringits; respectem les baixes. No garantim quantitats de reunions, contractes, terminis fixos ni ingressos.</p>"
+        },
+        {
+          "id": "alternatives",
+          "h": "Prospecció B2B gestionada enfront de contactes compartits",
+          "body": "<p>Les recomanacions, la cerca orgànica, les relacions amb contractistes generals i els portals de licitació poden continuar sent útils. Un mercat de contactes pot distribuir una consulta a diverses empreses; comprova’n l’origen, l’encaix comercial i la duplicació. Una llista no demostra que un immoble necessiti pintar-se.</p><p>La prospecció gestionada investiga comptes rellevants i inicia converses professionals aprovades, també sobre revisions de proveïdors abans de demanar pressupostos. Consulta el nostre <a href=\"/ca/services/b2b-appointment-setting/\">servei de concertació de reunions B2B</a> i l’<a href=\"/ca/pricing/\">abast i els preus actuals</a>.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Exemples independents de prospecció de pintura comercial",
+          "body": "<p>El <a href=\"https://www.abstraktmg.com/wp-content/uploads/2024/04/OutboundBDR-CaseStudy-AKPainting-031224.pdf\">cas d’A&amp;K Painting publicat per Abstrakt</a> informa de 22 reunions i propostes per més de 280.000 USD, no ingressos tancats. El <a href=\"https://www.fullfunnel.co/results/isp-painting-fullfunnel-flex-case-study\">cas d’ISP Painting publicat per FullFunnel</a> descriu una estratègia de proveïdor alternatiu per a cadenes comercials nacionals amb trucades en fred, i informa de 250.000 USD en oportunitats qualificades en 45 dies, no vendes tancades ni resultats exclusius del correu electrònic.</p><p>Són exemples històrics declarats pels proveïdors, no resultats auditats, típics ni de clients de Beespoke. Demostren un procés de compra, no una previsió. Abans de començar, valora el temps de pressupostació, la conversió d’ofertes i la contribució després dels costos d’execució, no només el nombre de contactes.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Veneu llistes de contactes de pintura comercial?",
+          "answer": "No. Oferim recerca, prospecció i qualificació gestionades, no un mercat de contactes residencials compartits."
+        },
+        {
+          "question": "Em podeu ajudar a entrar en llistes de contractistes homologats?",
+          "answer": "Podem identificar el procés de compra i buscar una conversa acordada. El comprador controla l’homologació i les ofertes han de respectar els seus requisits."
+        },
+        {
+          "question": "Podeu concertar visites de pintura?",
+          "answer": "Si encaixa amb l’oferta aprovada, podem buscar una conversa o visita acordada. El teu equip verifica la viabilitat i pressuposta la feina; no garantim un nombre de reunions."
+        },
+        {
+          "question": "Quins canals feu servir?",
+          "answer": "Correu electrònic en fred i LinkedIn dins l’abast acordat. Les trucades, si escauen, es defineixen i es pressuposten per separat."
+        },
+        {
+          "question": "Garantiu nous contractes de pintura?",
+          "answer": "No. Els terminis, el procés de compra, l’encaix, les respostes i la capacitat varien. Una conversa qualificada no garanteix un pressupost, contracte ni ingressos."
+        },
+        {
+          "question": "Quant costa captar clients de pintura comercial?",
+          "answer": "Consulta l’abast i els preus actuals i parlem de zona, serveis, eines i compromís mínim. El cost real per contracte guanyat depèn dels resultats mesurats."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "labels": {
+      "category": "Peinture professionnelle",
+      "service": "Prospection commerciale pour les entreprises de peinture",
+      "cta": "Étudier ma zone d’intervention en peinture",
+      "book": "Réserver un échange",
+      "related": "Ressources associées",
+      "relatedEyebrow": "Poursuivre vos recherches",
+      "final": "Développez un portefeuille de projets que vos équipes peuvent réaliser",
+      "finalLead": "Présentez votre zone d’intervention, vos services professionnels, votre capacité à établir des devis et les projets ciblés. Nous pouvons évaluer la pertinence d’une prospection ciblée.",
+      "price": "Périmètre et tarifs actuels",
+      "home": "Accueil",
+      "sections": "Sections de l’article",
+      "serviceKind": "Service sectoriel",
+      "view": "Voir le service",
+      "outbound": "Entreprises de peinture professionnelle : découvrez comment nous recherchons les comptes immobiliers et qualifions les échanges B2B."
+    },
+    "page": {
+      "route": "/industries/commercial-painting-lead-generation/",
+      "title": "Prospection B2B pour entreprises de peinture | Beespoke",
+      "description": "Identifiez les gestionnaires immobiliers avec une prospection B2B par e-mail et LinkedIn. Des échanges qualifiés, pas des contacts résidentiels partagés.",
+      "heading": "Prospection B2B pour les entreprises de peinture professionnelle",
+      "eyebrow": "Pour les entreprises établies de peinture commerciale et industrielle",
+      "lead": "Beespoke identifie les bâtiments professionnels et les interlocuteurs pertinents dans votre zone d’intervention, prépare une prospection personnalisée par e-mail à froid et LinkedIn, qualifie les réponses et transmet les échanges convenus à votre équipe commerciale ou chargée des devis. Nous ne vendons pas de contacts résidentiels partagés.",
+      "secondary": "Voir notre méthode de qualification",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "À qui s’adresse ce service ?",
+          "body": "<p>Notre prospection gérée s’adresse aux entreprises établies de peinture commerciale et industrielle disposant des autorisations et assurances nécessaires, d’une expérience démontrée, d’une zone d’intervention définie et d’équipes capables de réaliser de nouveaux travaux et d’établir des devis. Nous convenons des services que vous pouvez réellement assurer : remises en peinture planifiées, aménagement de locaux, maintenance ou revêtements spécialisés.</p><p>Nous distinguons une entreprise locale d’un prestataire multisite. Les entreprises exclusivement résidentielles, sans capacité à établir des devis ou dont les projets sont hors zone ne sont pas adaptées. La campagne respecte le périmètre minimal de projet pertinent, la disponibilité et les capacités justifiées.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Qui achète des prestations de peinture professionnelle ?",
+          "body": "<p>Le contact d’un bâtiment ne détient pas toujours le budget. Nous recherchons qui gère le site, valide les fournisseurs et autorise les travaux, sans traiter un intitulé de poste comme une preuve.</p><ul><li><strong>Gestionnaires immobiliers commerciaux :</strong> entretien de portefeuilles et aménagement pour les locataires ; identifier le gestionnaire ou le propriétaire qui décide.</li><li><strong>Services techniques du commerce et de l’hôtellerie :</strong> équipes régionales ou centrales qui coordonnent des ouvertures, rénovations et opérations multisites que vos équipes peuvent réaliser.</li><li><strong>Sites industriels et entrepôts :</strong> maintenance et exploitation, dans les limites de vos capacités justifiées en peinture professionnelle ou revêtements.</li><li><strong>Entreprises générales et spécialistes de l’aménagement :</strong> responsables des études, des devis ou de la sous-traitance chargés du référencement et des offres.</li></ul><p>Les acquisitions de sites annoncées, ouvertures ou projets de rénovation constituent un motif de recherche du circuit d’achat. Ils ne prouvent ni un besoin de peinture, ni un budget, ni une défaillance du fournisseur actuel.</p>"
+        },
+        {
+          "id": "vendor-route",
+          "h": "Pourquoi prospecter avant un appel d’offres de peinture ?",
+          "body": "<p>Les exploitants professionnels ont souvent des fournisseurs habituels. Un premier échange utile peut préciser comment les fournisseurs référencés ou de secours sont évalués, si un chargé de devis peut discuter d’un prochain projet ou quand une revue de maintenance est prévue. Nous n’insinuons pas que le prospect remplacera son prestataire actuel.</p><p>Des processus réels illustrent cette possibilité. Le <a href=\"https://www.hometeampm.com/about/vendor-relations\">programme de référencement de HomeTeam Property Management</a> inclut la peinture et précise qu’une inscription ne garantit pas de travaux. L’<a href=\"https://www.alamedaca.gov/BUSINESS/Bid-on-City-Contracts/Request-for-Proposal-for-a-4-Year-On-Call-Painting-Maintenance\">appel d’offres historique de la ville d’Alameda pour la maintenance des peintures</a> décrit un marché de quatre ans à la demande. Le délai a expiré : c’est un exemple de procédure, pas une opportunité active.</p><p>Pour les marchés publics ou institutionnels, la procédure publiée s’impose. Nous ne contournons jamais les exigences d’inscription ou d’appel d’offres. Une mise en relation, un référencement, une invitation à soumissionner et un contrat signé sont des étapes différentes.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Comment fonctionne notre prospection de peinture professionnelle ?",
+          "body": "<ol><li><strong>Définir la campagne :</strong> convenir de la zone, des travaux, du périmètre minimal pertinent, de la capacité, des exclusions et des affirmations vérifiables.</li><li><strong>Rechercher :</strong> identifier les bâtiments ou portefeuilles pertinents et les responsables de fournisseurs ; consigner les sources et incertitudes.</li><li><strong>Préparer le contact :</strong> rédiger des e-mails à froid et/ou messages LinkedIn personnalisés dans le périmètre convenu et les soumettre à validation avant lancement.</li><li><strong>Gérer les réponses :</strong> distinguer l’intérêt, les mises en relation, les démarches de référencement, les contacts hors cible et les désinscriptions.</li><li><strong>Qualifier et transmettre :</strong> partager la prochaine étape convenue et les propos réels de l’acheteur. Votre équipe évalue le site, établit le devis et prend les décisions techniques et de sécurité.</li><li><strong>Revoir les résultats :</strong> ajuster selon la zone, le bâtiment, l’adéquation et les réponses réelles, plutôt que le volume de la liste.</li></ol>"
+        },
+        {
+          "id": "qualification",
+          "h": "Qu’est-ce qu’un rendez-vous qualifié en peinture ?",
+          "body": "<p>Nous convenons de critères : bâtiment ou portefeuille, zone, type de travaux, rôle et procédure d’achat, besoin ou calendrier déclaré, accord explicite pour un échange pertinent ou une visite. Les éléments inconnus restent identifiés comme tels.</p><ul><li>Une fiche contact n’est pas une opportunité qualifiée.</li><li>Une mise en relation ou une inscription fournisseur est une étape distincte, pas une visite planifiée.</li><li>Un rendez-vous fixé n’est pas nécessairement tenu ni qualifié.</li><li>Un devis ou une proposition n’est ni un contrat ni un chiffre d’affaires.</li></ul><p>Nous excluons les bâtiments non adaptés, travaux hors capacité et procédures restreintes ; nous respectons les désinscriptions. Nous ne garantissons ni nombre de rendez-vous, ni contrats, ni délai fixe, ni chiffre d’affaires.</p>"
+        },
+        {
+          "id": "alternatives",
+          "h": "Prospection B2B gérée ou contacts de peinture partagés ?",
+          "body": "<p>Les recommandations, la recherche organique, les relations avec les entreprises générales et les plateformes d’appels d’offres peuvent rester utiles. Une place de marché peut distribuer la même demande à plusieurs entreprises ; vérifiez son origine, son adéquation commerciale et sa diffusion. Une liste ne prouve pas qu’un bâtiment doit être peint.</p><p>La prospection gérée recherche des comptes pertinents et lance des échanges professionnels validés, notamment sur le référencement avant les demandes de devis. Consultez notre <a href=\"/fr/services/b2b-appointment-setting/\">service de prise de rendez-vous B2B</a> et le <a href=\"/fr/pricing/\">périmètre et les tarifs actuels</a>.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Exemples indépendants de prospection en peinture professionnelle",
+          "body": "<p>L’<a href=\"https://www.abstraktmg.com/wp-content/uploads/2024/04/OutboundBDR-CaseStudy-AKPainting-031224.pdf\">étude de cas A&amp;K Painting publiée par Abstrakt</a> indique 22 rendez-vous et des propositions de plus de 280 000 USD, pas du chiffre d’affaires réalisé. L’<a href=\"https://www.fullfunnel.co/results/isp-painting-fullfunnel-flex-case-study\">étude de cas ISP Painting publiée par FullFunnel</a> décrit une stratégie de prestataire de secours pour des réseaux commerciaux nationaux par appels à froid, et annonce 250 000 USD d’opportunités qualifiées en 45 jours, pas des ventes réalisées ni des résultats propres aux e-mails.</p><p>Ces exemples historiques sont déclarés par les prestataires ; ils ne sont ni audités, ni représentatifs, ni des résultats de clients de Beespoke. Ils illustrent un circuit d’achat, pas une prévision. Avant de commencer, évaluez le temps consacré aux devis, leur conversion et la contribution après les coûts d’exécution, plutôt que le nombre de contacts.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vendez-vous des listes de contacts pour la peinture professionnelle ?",
+          "answer": "Non. Nous proposons recherche, prospection et qualification gérées, pas une place de marché de contacts résidentiels partagés."
+        },
+        {
+          "question": "Pouvez-vous m’aider à intégrer des listes de fournisseurs référencés ?",
+          "answer": "Nous pouvons identifier la procédure d’achat et rechercher un échange convenu. L’acheteur décide du référencement et les candidatures doivent respecter ses exigences."
+        },
+        {
+          "question": "Pouvez-vous organiser des visites pour des travaux de peinture ?",
+          "answer": "Si l’offre validée s’y prête, nous pouvons rechercher un échange ou une visite convenue. Votre équipe vérifie la faisabilité et établit le devis ; aucun nombre de rendez-vous n’est garanti."
+        },
+        {
+          "question": "Quels canaux utilisez-vous ?",
+          "answer": "E-mail à froid et LinkedIn dans le périmètre convenu. Les appels, si adaptés, font l’objet d’un périmètre et d’un devis séparés."
+        },
+        {
+          "question": "Garantissez-vous de nouveaux contrats de peinture ?",
+          "answer": "Non. Calendrier, procédures d’achat, adéquation, réponses et capacité varient. Un échange qualifié ne garantit ni devis, ni contrat, ni chiffre d’affaires."
+        },
+        {
+          "question": "Combien coûte la prospection pour une entreprise de peinture ?",
+          "answer": "Consultez le périmètre et les tarifs actuels et échangeons sur la zone, les services, les outils et l’engagement minimal. Le coût réel par contrat remporté dépend des résultats mesurés."
+        }
+      ]
+    }
+  }
+}

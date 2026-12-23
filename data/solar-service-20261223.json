@@ -1,0 +1,366 @@
+{
+  "en": {
+    "labels": {
+      "category": "Commercial solar",
+      "service": "Commercial solar lead generation",
+      "cta": "Review my commercial solar territory",
+      "book": "Book a conversation",
+      "related": "Related resources",
+      "relatedEyebrow": "Continue researching",
+      "final": "Build a commercial solar pipeline your team can assess",
+      "finalLead": "Bring your service territory, project criteria, delivery capacity and approved offer. We can assess whether targeted B2B prospecting fits your commercial solar sales strategy.",
+      "price": "Current scope and pricing",
+      "home": "Home",
+      "sections": "Article sections",
+      "serviceKind": "Industry service",
+      "view": "View service",
+      "outbound": "For commercial solar installers and developers, see how we identify business accounts, reach relevant decision-makers and qualify next steps."
+    },
+    "page": {
+      "route": "/industries/commercial-solar-lead-generation/",
+      "title": "Commercial Solar Lead Generation & Appointment Setting | Beespoke",
+      "description": "Find commercial and industrial solar buyers through researched B2B email and LinkedIn outreach. Qualify conversations, not shared homeowner leads.",
+      "heading": "Commercial solar lead generation for installers and developers",
+      "eyebrow": "For established commercial and industrial solar providers",
+      "lead": "Beespoke researches commercial sites and business decision-makers in your service area, prepares personalized cold email and LinkedIn outreach, qualifies replies and hands agreed next steps to your sales team. We focus on commercial and industrial solar opportunities, not shared homeowner leads or technical site assessments.",
+      "secondary": "See our qualification process",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "Who this is for",
+          "body": "<p>Our managed prospecting service is designed for established commercial and industrial (C&amp;I) solar installers and developers, including engineering, procurement and construction (EPC) providers. You should have relevant project experience, a defined territory and project profile, appropriate credentials and capacity to assess and deliver projects. Your team determines which engineering, financing or installation options it actually offers.</p><p>A provider focused on rooftop projects within one utility territory needs a different list from a developer serving multi-site industrial portfolios. We exclude residential-only work, utility-scale-only developers and accounts outside your agreed capabilities.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Who decides on a commercial solar project?",
+          "body": "<p>We research the business and the site, then identify the relevant decision route. The owner of a building, the operator and the electricity purchaser may be different organizations.</p><ul><li><strong>Manufacturing and industrial facilities:</strong> owners, operations leaders, facilities managers and finance teams evaluating site energy projects.</li><li><strong>Warehouses, cold storage and distribution:</strong> site and portfolio operations, energy or finance leads, subject to actual occupancy, electricity use and building suitability.</li><li><strong>Commercial property owners and asset managers:</strong> decision-makers who control the roof and coordinate with tenants, electricity customers and other stakeholders.</li></ul><p>Publicly announced expansion, roof renewal or energy-efficiency projects can help prioritize research. They do not prove that a company wants solar, has a suitable roof or has approved a budget.</p>"
+        },
+        {
+          "id": "process",
+          "h": "How commercial solar prospecting works",
+          "body": "<ol><li><strong>Agree the campaign:</strong> define the service territory, target project types, capacity, approved offer and exclusions with your team.</li><li><strong>Research real accounts:</strong> identify facilities and relevant business contacts; record the source and uncertainty of each useful fact.</li><li><strong>Prepare outreach:</strong> write tailored cold email and/or LinkedIn messages within the agreed scope and review lists and copy before launch.</li><li><strong>Manage replies:</strong> distinguish genuine interest, internal referrals, procurement instructions and opt-outs.</li><li><strong>Qualify and hand off:</strong> capture buyer-confirmed context, the actual decision route and agreed next step for your sales team.</li><li><strong>Refine:</strong> review account fit, held conversations and progress toward technical evaluation or proposals separately.</li></ol><p>Beespoke handles research and outreach, not structural, electrical, financial or permitting advice. Your team owns technical discovery, site assessment, proposals and engineering.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "What counts as a qualified commercial solar meeting?",
+          "body": "<p>We agree a scorecard before outreach. A relevant meeting should identify a real business site or property portfolio within your service area, the contact’s role or authority, the stated interest or timing, any known ownership or occupancy constraints, and explicit agreement to a relevant conversation with your team.</p><p>Where information is available and the buyer is willing to discuss it, we record who controls the roof and electricity account, existing arrangements, indicative electricity use and the timing of any planned work. Unknowns stay unknown. A roof footprint or a job title does not establish feasibility or decision authority.</p><ul><li>A contact record is not a qualified opportunity.</li><li>A referral, booked meeting and held meeting are different outcomes.</li><li>A site assessment, issued proposal and signed project are different again.</li></ul><p>Your technical team confirms roof condition, structural and electrical suitability, utility requirements, electricity economics, financing and permissions. No project, savings or appointment volume is guaranteed.</p>"
+        },
+        {
+          "id": "difference",
+          "h": "Shared solar leads versus managed B2B outreach",
+          "body": "<p>Solar lead marketplaces may resell enquiries; general solar searches often attract residential customers. We instead research accounts matching your commercial offer and approach the people who may be involved in a business decision. We are not selling a list of homeowners, unverified site enquiries or guaranteed installations.</p><p>Referrals, inbound marketing and existing partner relationships can remain valuable. Managed outbound adds a deliberate way to pursue selected business accounts. Learn about our <a href=\"/services/b2b-appointment-setting/\">B2B appointment-setting service</a>, <a href=\"/services/linkedin-lead-generation/\">LinkedIn prospecting</a> and <a href=\"/pricing/\">current pricing and scope</a>.</p>"
+        },
+        {
+          "id": "evidence",
+          "h": "Why site and buyer qualification matter",
+          "body": "<p>Commercial solar is commissioned for real operating sites. For example, <a href=\"https://www.beauflor.us/en/Inspiration-and-tools/blog/beauflor-energizes-metro-atlantas-largest-generating-rooftop-solar-system\">Beauflor’s own manufacturing-site announcement</a> describes a rooftop project in Georgia through a solar energy procurement agreement. <a href=\"https://www.raymondcorp.com/news/2024/raymond-implements-energy-storage-and-solar-energy-generating-system-at-distribution-warehouse\">The Raymond Corporation’s announcement</a> describes solar and storage at its New York distribution warehouse.</p><p>These are independent industry examples, not Beespoke customers or current sales opportunities. They illustrate different property and operating contexts. The <a href=\"https://www.energy.gov/cmei/femp/federal-distributed-energy-project-implementation-process-phase-3-project-validation\">U.S. Department of Energy’s project-validation guidance</a> and <a href=\"https://www.nyserda.ny.gov/All-Programs/NY-Sun/On-site-Solar/Businesses/Solar-101-for-Businesses\">NYSERDA’s solar guide for businesses</a> explain the importance of site conditions, electricity needs and lease or ownership constraints. The contractor—not a prospecting agency—must assess these factors.</p>"
+        },
+        {
+          "id": "illustration",
+          "h": "An example of a researched outreach approach",
+          "body": "<p>Suppose your team installs rooftop solar for owner-operated industrial sites within a defined region. If a business publicly announces a facility expansion, we can confirm the announcement, identify the appropriate facilities or operations decision route and ask whether an evaluation of on-site energy options is planned. We would not claim that its roof can host solar or that a project will save a particular amount.</p><p>If the buyer confirms interest and agrees to a conversation, we pass that exact context and remaining questions to your team. If there is no project or decision timing, we record it honestly. This is an illustrative workflow, not a reported client result.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do you sell commercial solar lead lists?",
+          "answer": "No. We offer managed B2B account research, cold email and LinkedIn outreach, reply qualification and agreed handoffs, not a marketplace for shared consumer leads."
+        },
+        {
+          "question": "Can you find commercial rooftop solar prospects in my territory?",
+          "answer": "We first review your actual service area, project requirements, delivery capability and exclusions. We then assess whether a suitable business account universe exists; site suitability must be confirmed by your technical team."
+        },
+        {
+          "question": "Can you qualify solar project feasibility or savings?",
+          "answer": "No. We can record buyer-provided context and questions for your team. Your qualified professionals assess roof and electrical conditions, utility rules, project economics, financing and permissions."
+        },
+        {
+          "question": "Which prospecting channels do you use?",
+          "answer": "Cold email and LinkedIn within the agreed written scope. Calling, where appropriate, is separately scoped and quoted."
+        },
+        {
+          "question": "How long does commercial solar lead generation take?",
+          "answer": "Timing depends on account coverage, buyer response, capital planning and technical review. We review campaign progress and held conversations separately from proposals and eventual contracts; we do not promise a fixed timeline."
+        },
+        {
+          "question": "How much does commercial solar lead generation cost?",
+          "answer": "See our current pricing and discuss your territory, scope, tools and minimum commitment. Costs per signed project cannot be estimated honestly without actual results."
+        }
+      ]
+    }
+  },
+  "es": {
+    "labels": {
+      "category": "Solar comercial",
+      "service": "Captación de clientes de solar comercial",
+      "cta": "Revisar mi zona de actividad solar",
+      "book": "Reservar una conversación",
+      "related": "Recursos relacionados",
+      "relatedEyebrow": "Sigue investigando",
+      "final": "Desarrolla una cartera de oportunidades solares que tu equipo pueda evaluar",
+      "finalLead": "Trae tu zona de servicio, criterios de proyecto, capacidad de ejecución y oferta aprobada. Podemos valorar si la prospección B2B encaja en tu estrategia comercial de energía solar.",
+      "price": "Alcance y precios actuales",
+      "home": "Inicio",
+      "sections": "Secciones del artículo",
+      "serviceKind": "Servicio sectorial",
+      "view": "Ver servicio",
+      "outbound": "Para instaladores y promotores de solar comercial, descubre cómo investigamos empresas, identificamos a los responsables y cualificamos los siguientes pasos."
+    },
+    "page": {
+      "route": "/industries/commercial-solar-lead-generation/",
+      "title": "Captación de clientes para energía solar comercial | Beespoke",
+      "description": "Prospección B2B por correo y LinkedIn para instaladores de solar comercial e industrial. Cualifica reuniones sin comprar contactos residenciales.",
+      "heading": "Captación de clientes de energía solar comercial para instaladores y promotores",
+      "eyebrow": "Para proveedores consolidados de energía solar comercial e industrial",
+      "lead": "Beespoke investiga emplazamientos comerciales y responsables de empresas en tu zona de servicio, prepara mensajes personalizados por correo y LinkedIn, cualifica las respuestas y traslada a tu equipo comercial los siguientes pasos acordados. Nos centramos en oportunidades de solar comercial e industrial, no en contactos residenciales compartidos ni evaluaciones técnicas de inmuebles.",
+      "secondary": "Consulta nuestro proceso de cualificación",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "A quién va dirigido",
+          "body": "<p>Nuestro servicio de prospección gestionada está pensado para instaladores y promotores consolidados de energía solar comercial e industrial (C&amp;I), incluidos proveedores de ingeniería, suministro y construcción (EPC). Debes contar con experiencia en proyectos relevantes, una zona y un perfil de proyecto definidos, las credenciales adecuadas y capacidad para evaluar y ejecutar proyectos. Tu equipo determina qué opciones de ingeniería, financiación o instalación ofrece realmente.</p><p>Un instalador centrado en cubiertas dentro de una zona eléctrica necesita una lista diferente de un promotor que trabaja con carteras industriales de múltiples emplazamientos. Excluimos el trabajo exclusivamente residencial, los promotores dedicados únicamente a grandes plantas y las empresas que quedan fuera de las capacidades acordadas.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "¿Quién decide sobre un proyecto solar comercial?",
+          "body": "<p>Investigamos la empresa y el emplazamiento y después identificamos la vía de decisión pertinente. El propietario del edificio, su operador y quien compra la electricidad pueden ser organizaciones distintas.</p><ul><li><strong>Instalaciones industriales y de fabricación:</strong> propietarios, responsables de operaciones e instalaciones y equipos financieros que evalúan proyectos energéticos.</li><li><strong>Almacenes, frío industrial y distribución:</strong> responsables de operaciones, energía o finanzas de cada centro o cartera, según la ocupación, el consumo y las características del inmueble.</li><li><strong>Propietarios de inmuebles comerciales y gestores de activos:</strong> responsables que controlan la cubierta y coordinan a inquilinos, compradores de electricidad y demás partes.</li></ul><p>Las ampliaciones, renovaciones de cubiertas o iniciativas de eficiencia energética anunciadas públicamente ayudan a priorizar. No demuestran que la empresa quiera instalar solar, disponga de una cubierta apta o haya aprobado un presupuesto.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Cómo funciona la prospección solar comercial",
+          "body": "<ol><li><strong>Acordar la campaña:</strong> definir territorio, tipos de proyecto, capacidad, oferta aprobada y exclusiones con tu equipo.</li><li><strong>Investigar empresas reales:</strong> identificar instalaciones y contactos pertinentes; documentar la fuente y la incertidumbre de cada dato útil.</li><li><strong>Preparar los mensajes:</strong> redactar correos de prospección o mensajes de LinkedIn dentro del alcance acordado y revisar las listas y el texto antes del lanzamiento.</li><li><strong>Gestionar respuestas:</strong> distinguir interés genuino, derivaciones internas, instrucciones de compra y solicitudes de no recibir más mensajes.</li><li><strong>Cualificar y trasladar:</strong> recoger el contexto confirmado por el comprador, la vía de decisión real y el siguiente paso acordado para tu equipo comercial.</li><li><strong>Mejorar:</strong> revisar por separado el encaje de las empresas, las conversaciones celebradas y el avance hacia evaluaciones técnicas o propuestas.</li></ol><p>Beespoke se ocupa de la investigación y la prospección, no del asesoramiento estructural, eléctrico, financiero o de permisos. Tu equipo dirige la evaluación técnica, las visitas, las propuestas y la ingeniería.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "¿Qué se considera una reunión solar comercial cualificada?",
+          "body": "<p>Acordamos los criterios antes de contactar. Una reunión pertinente debe identificar una instalación empresarial o cartera inmobiliaria real dentro de tu zona, la función o autoridad del contacto, el interés o plazo manifestado, las posibles limitaciones conocidas de propiedad u ocupación y su aceptación expresa de una conversación pertinente con tu equipo.</p><p>Cuando se dispone de información y el comprador quiere compartirla, registramos quién controla la cubierta y la cuenta eléctrica, los acuerdos existentes, el consumo eléctrico orientativo y las fechas previstas de posibles obras. Las incógnitas siguen siendo incógnitas. Una superficie de cubierta o un cargo no demuestran viabilidad ni autoridad de decisión.</p><ul><li>Un registro de contacto no es una oportunidad cualificada.</li><li>Una derivación, una reunión reservada y una reunión celebrada son resultados distintos.</li><li>Una evaluación del emplazamiento, una propuesta y un proyecto firmado son etapas diferentes.</li></ul><p>Tu equipo técnico confirma el estado de la cubierta, la idoneidad estructural y eléctrica, los requisitos de la suministradora, la economía energética, la financiación y los permisos. No garantizamos proyectos, ahorros ni volumen de reuniones.</p>"
+        },
+        {
+          "id": "difference",
+          "h": "Contactos solares compartidos frente a prospección B2B gestionada",
+          "body": "<p>Los portales de contactos solares pueden revender consultas a varias empresas, y las búsquedas genéricas suelen atraer a particulares. En cambio, investigamos empresas que encajan con tu oferta comercial y contactamos con las personas que pueden intervenir en una decisión empresarial. No vendemos listas de propietarios de viviendas, solicitudes sin verificar ni instalaciones garantizadas.</p><p>Las recomendaciones, el marketing de atracción y las relaciones con socios pueden seguir siendo útiles. La prospección gestionada añade una vía deliberada para llegar a empresas seleccionadas. Consulta nuestro <a href=\"/es/services/b2b-appointment-setting/\">servicio de concertación de reuniones B2B</a>, la <a href=\"/es/services/linkedin-lead-generation/\">prospección en LinkedIn</a> y el <a href=\"/es/pricing/\">alcance y los precios actuales</a>.</p>"
+        },
+        {
+          "id": "evidence",
+          "h": "Por qué importan el emplazamiento y el comprador",
+          "body": "<p>Los proyectos solares comerciales se contratan para instalaciones operativas reales. Por ejemplo, <a href=\"https://www.beauflor.us/en/Inspiration-and-tools/blog/beauflor-energizes-metro-atlantas-largest-generating-rooftop-solar-system\">el anuncio de Beauflor sobre su planta industrial</a> describe un proyecto solar en cubierta en Georgia mediante un acuerdo de suministro de energía solar. <a href=\"https://www.raymondcorp.com/news/2024/raymond-implements-energy-storage-and-solar-energy-generating-system-at-distribution-warehouse\">El anuncio de The Raymond Corporation</a> describe la instalación de solar y almacenamiento en su almacén de distribución de Nueva York.</p><p>Son ejemplos sectoriales independientes, no clientes de Beespoke ni oportunidades de venta actuales. Ilustran distintos contextos inmobiliarios y operativos. La <a href=\"https://www.energy.gov/cmei/femp/federal-distributed-energy-project-implementation-process-phase-3-project-validation\">guía de validación de proyectos del Departamento de Energía de EE. UU.</a> y la <a href=\"https://www.nyserda.ny.gov/All-Programs/NY-Sun/On-site-Solar/Businesses/Solar-101-for-Businesses\">guía solar para empresas de NYSERDA</a> explican la importancia de las condiciones del emplazamiento, las necesidades eléctricas y las limitaciones de arrendamiento o propiedad. La evaluación corresponde al instalador, no a una agencia de prospección.</p>"
+        },
+        {
+          "id": "illustration",
+          "h": "Ejemplo de un enfoque de prospección basado en investigación",
+          "body": "<p>Supongamos que tu equipo instala solar en cubiertas de centros industriales explotados por sus propietarios dentro de una región concreta. Si una empresa anuncia públicamente una ampliación, podemos confirmar el anuncio, identificar a los responsables de instalaciones u operaciones y preguntar si prevé evaluar opciones energéticas in situ. No afirmaríamos que la cubierta admite paneles ni que el proyecto generará un ahorro determinado.</p><p>Si el comprador confirma interés y acepta conversar, trasladamos ese contexto exacto y las preguntas pendientes a tu equipo. Si no hay proyecto ni plazo de decisión, lo registramos. Es un ejemplo de proceso, no un resultado real de un cliente.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Vendéis listas de contactos de solar comercial?",
+          "answer": "No. Ofrecemos investigación de cuentas B2B, prospección por correo y LinkedIn, cualificación de respuestas y traslado de los siguientes pasos acordados, no un portal de contactos de particulares compartidos."
+        },
+        {
+          "question": "¿Podéis encontrar empresas para proyectos solares en cubiertas en mi zona?",
+          "answer": "Primero revisamos tu zona real de servicio, los requisitos de proyecto, la capacidad de ejecución y las exclusiones. Después valoramos si existen suficientes empresas pertinentes; la idoneidad del emplazamiento debe confirmarla tu equipo técnico."
+        },
+        {
+          "question": "¿Podéis validar la viabilidad o los ahorros del proyecto?",
+          "answer": "No. Podemos registrar el contexto y las preguntas del comprador para tu equipo. Tus profesionales cualificados evalúan la cubierta, las instalaciones eléctricas, las reglas de la suministradora, la economía del proyecto, la financiación y los permisos."
+        },
+        {
+          "question": "¿Qué canales de prospección utilizáis?",
+          "answer": "Correo de prospección y LinkedIn dentro del alcance acordado por escrito. Las llamadas, cuando procedan, se presupuestan y delimitan por separado."
+        },
+        {
+          "question": "¿Cuánto tarda la captación de clientes de energía solar comercial?",
+          "answer": "Depende de la cobertura de empresas, las respuestas, la planificación de inversiones y la revisión técnica. Separamos las conversaciones celebradas de las propuestas y contratos finales; no prometemos un plazo fijo."
+        },
+        {
+          "question": "¿Cuánto cuesta captar clientes de energía solar comercial?",
+          "answer": "Consulta nuestros precios actuales y habla con nosotros sobre tu zona, alcance, herramientas y compromiso mínimo. Sin resultados reales no podemos estimar con rigor el coste por proyecto firmado."
+        }
+      ]
+    }
+  },
+  "ca": {
+    "labels": {
+      "category": "Solar comercial",
+      "service": "Captació de clients d’energia solar comercial",
+      "cta": "Revisar la meva zona d’activitat solar",
+      "book": "Reservar una conversa",
+      "related": "Recursos relacionats",
+      "relatedEyebrow": "Continua investigant",
+      "final": "Construeix una cartera d’oportunitats solars que el teu equip pugui avaluar",
+      "finalLead": "Porta la teva zona de servei, els criteris de projecte, la capacitat d’execució i l’oferta aprovada. Podem valorar si la prospecció B2B encaixa en la teva estratègia comercial d’energia solar.",
+      "price": "Abast i preus actuals",
+      "home": "Inici",
+      "sections": "Seccions de l’article",
+      "serviceKind": "Servei sectorial",
+      "view": "Veure el servei",
+      "outbound": "Per a instal·ladors i promotors de solar comercial, descobreix com investiguem empreses, identifiquem els responsables i qualifiquem els passos següents."
+    },
+    "page": {
+      "route": "/industries/commercial-solar-lead-generation/",
+      "title": "Captació de clients per a energia solar comercial | Beespoke",
+      "description": "Prospecció B2B per correu i LinkedIn per a instal·ladors de solar comercial i industrial. Qualifica reunions sense comprar contactes residencials.",
+      "heading": "Captació de clients d’energia solar comercial per a instal·ladors i promotors",
+      "eyebrow": "Per a proveïdors consolidats d’energia solar comercial i industrial",
+      "lead": "Beespoke investiga emplaçaments comercials i responsables d’empreses a la teva zona de servei, prepara missatges personalitzats per correu electrònic i LinkedIn, qualifica les respostes i trasllada al teu equip comercial els passos següents acordats. Ens centrem en oportunitats de solar comercial i industrial, no en contactes residencials compartits ni avaluacions tècniques d’immobles.",
+      "secondary": "Consulta el nostre procés de qualificació",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "A qui s’adreça",
+          "body": "<p>El nostre servei de prospecció gestionada està pensat per a instal·ladors i promotors consolidats d’energia solar comercial i industrial (C&amp;I), inclosos proveïdors d’enginyeria, aprovisionament i construcció (EPC). Cal disposar d’experiència en projectes pertinents, una zona i un perfil de projecte definits, les credencials adequades i capacitat per avaluar i executar projectes. El teu equip determina quines opcions d’enginyeria, finançament o instal·lació ofereix realment.</p><p>Un instal·lador centrat en cobertes dins d’una zona elèctrica necessita una llista diferent de la d’un promotor que treballa amb carteres industrials de múltiples emplaçaments. Excloem la feina exclusivament residencial, els promotors dedicats únicament a grans plantes i les empreses que queden fora de les capacitats acordades.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Qui decideix sobre un projecte solar comercial?",
+          "body": "<p>Investiguem l’empresa i l’emplaçament i després identifiquem la via de decisió pertinent. El propietari de l’edifici, l’operador i qui compra l’electricitat poden ser organitzacions diferents.</p><ul><li><strong>Instal·lacions industrials i de fabricació:</strong> propietaris, responsables d’operacions i instal·lacions i equips financers que avaluen projectes energètics.</li><li><strong>Magatzems, fred industrial i distribució:</strong> responsables d’operacions, energia o finances de cada centre o cartera, segons l’ocupació real, el consum i les característiques de l’immoble.</li><li><strong>Propietaris d’immobles comercials i gestors d’actius:</strong> responsables que controlen la coberta i coordinen llogaters, compradors d’electricitat i altres parts.</li></ul><p>Les ampliacions, renovacions de cobertes o iniciatives d’eficiència energètica anunciades públicament poden ajudar a prioritzar. No demostren que l’empresa vulgui instal·lar solar, tingui una coberta apta o hagi aprovat un pressupost.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Com funciona la prospecció solar comercial",
+          "body": "<ol><li><strong>Acordar la campanya:</strong> definir el territori, els tipus de projecte, la capacitat, l’oferta aprovada i les exclusions amb el teu equip.</li><li><strong>Investigar empreses reals:</strong> identificar instal·lacions i contactes pertinents; documentar la font i la incertesa de cada dada útil.</li><li><strong>Preparar els missatges:</strong> redactar correus de prospecció o missatges de LinkedIn dins l’abast acordat i revisar les llistes i el text abans del llançament.</li><li><strong>Gestionar respostes:</strong> distingir l’interès genuí, les derivacions internes, les instruccions de compra i les sol·licituds de no rebre més missatges.</li><li><strong>Qualificar i traslladar:</strong> recollir el context confirmat pel comprador, la via de decisió real i el pas següent acordat per al teu equip comercial.</li><li><strong>Millorar:</strong> revisar per separat l’encaix de les empreses, les converses mantingudes i l’avenç cap a avaluacions tècniques o propostes.</li></ol><p>Beespoke s’ocupa de la investigació i la prospecció, no de l’assessorament estructural, elèctric, financer o de permisos. El teu equip dirigeix l’avaluació tècnica, les visites, les propostes i l’enginyeria.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "Què es considera una reunió solar comercial qualificada?",
+          "body": "<p>Acordem els criteris abans de contactar. Una reunió pertinent ha d’identificar una instal·lació empresarial o cartera immobiliària real dins la teva zona, la funció o autoritat del contacte, l’interès o el termini manifestat, les limitacions conegudes de propietat o ocupació i l’acceptació expressa d’una conversa pertinent amb el teu equip.</p><p>Quan es disposa d’informació i el comprador vol compartir-la, anotem qui controla la coberta i el compte elèctric, els acords existents, el consum elèctric orientatiu i les dates previstes de possibles obres. Les incògnites continuen sent incògnites. Una superfície de coberta o un càrrec no demostren viabilitat ni autoritat de decisió.</p><ul><li>Un registre de contacte no és una oportunitat qualificada.</li><li>Una derivació, una reunió reservada i una reunió celebrada són resultats diferents.</li><li>Una avaluació de l’emplaçament, una proposta i un projecte signat són etapes diferents.</li></ul><p>El teu equip tècnic confirma l’estat de la coberta, la idoneïtat estructural i elèctrica, els requisits de la subministradora, l’economia energètica, el finançament i els permisos. No garantim projectes, estalvis ni volum de reunions.</p>"
+        },
+        {
+          "id": "difference",
+          "h": "Contactes solars compartits o prospecció B2B gestionada",
+          "body": "<p>Els portals de contactes solars poden revendre consultes a diverses empreses, i les cerques genèriques solen atreure particulars. En canvi, investiguem empreses que encaixen amb la teva oferta comercial i contactem amb les persones que poden intervenir en una decisió empresarial. No venem llistes de propietaris d’habitatges, sol·licituds sense verificar ni instal·lacions garantides.</p><p>Les recomanacions, el màrqueting d’atracció i les relacions amb socis poden continuar sent útils. La prospecció gestionada afegeix una via deliberada per arribar a empreses seleccionades. Consulta el nostre <a href=\"/ca/services/b2b-appointment-setting/\">servei de concertació de reunions B2B</a>, la <a href=\"/ca/services/linkedin-lead-generation/\">prospecció a LinkedIn</a> i l’<a href=\"/ca/pricing/\">abast i els preus actuals</a>.</p>"
+        },
+        {
+          "id": "evidence",
+          "h": "Per què importen l’emplaçament i el comprador",
+          "body": "<p>Els projectes solars comercials es contracten per a instal·lacions operatives reals. Per exemple, <a href=\"https://www.beauflor.us/en/Inspiration-and-tools/blog/beauflor-energizes-metro-atlantas-largest-generating-rooftop-solar-system\">l’anunci de Beauflor sobre la seva planta industrial</a> descriu un projecte solar en coberta a Geòrgia mitjançant un acord de subministrament d’energia solar. <a href=\"https://www.raymondcorp.com/news/2024/raymond-implements-energy-storage-and-solar-energy-generating-system-at-distribution-warehouse\">L’anunci de The Raymond Corporation</a> descriu solar i emmagatzematge al seu magatzem de distribució de Nova York.</p><p>Són exemples sectorials independents, no clients de Beespoke ni oportunitats de venda actuals. Il·lustren contextos immobiliaris i operatius diferents. La <a href=\"https://www.energy.gov/cmei/femp/federal-distributed-energy-project-implementation-process-phase-3-project-validation\">guia de validació de projectes del Departament d’Energia dels EUA</a> i la <a href=\"https://www.nyserda.ny.gov/All-Programs/NY-Sun/On-site-Solar/Businesses/Solar-101-for-Businesses\">guia solar per a empreses de NYSERDA</a> expliquen la importància de les condicions de l’emplaçament, les necessitats elèctriques i les limitacions d’arrendament o propietat. L’avaluació correspon a l’instal·lador, no a una agència de prospecció.</p>"
+        },
+        {
+          "id": "illustration",
+          "h": "Un exemple de prospecció basada en la investigació",
+          "body": "<p>Suposem que el teu equip instal·la solar en cobertes de centres industrials explotats pels seus propietaris dins d’una regió concreta. Si una empresa anuncia públicament una ampliació, podem confirmar l’anunci, identificar els responsables d’instal·lacions o operacions i preguntar si preveu avaluar opcions energètiques in situ. No afirmaríem que la coberta admet plaques ni que el projecte generarà un estalvi determinat.</p><p>Si el comprador confirma interès i accepta conversar, traslladem aquest context exacte i les preguntes pendents al teu equip. Si no hi ha projecte ni termini de decisió, ho anotem. És un exemple de procés, no un resultat real d’un client.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Veneu llistes de contactes de solar comercial?",
+          "answer": "No. Oferim investigació de comptes B2B, prospecció per correu electrònic i LinkedIn, qualificació de respostes i trasllat dels passos següents acordats, no un portal de contactes compartits de particulars."
+        },
+        {
+          "question": "Podeu trobar empreses per a projectes solars en cobertes a la meva zona?",
+          "answer": "Primer revisem la teva zona real de servei, els requisits de projecte, la capacitat d’execució i les exclusions. Després valorem si existeixen prou empreses pertinents; la idoneïtat de l’emplaçament l’ha de confirmar el teu equip tècnic."
+        },
+        {
+          "question": "Podeu validar la viabilitat o els estalvis del projecte?",
+          "answer": "No. Podem anotar el context i les preguntes del comprador per al teu equip. Els teus professionals qualificats avaluen la coberta, les instal·lacions elèctriques, les normes de la subministradora, l’economia del projecte, el finançament i els permisos."
+        },
+        {
+          "question": "Quins canals de prospecció utilitzeu?",
+          "answer": "Correu de prospecció i LinkedIn dins l’abast acordat per escrit. Les trucades, quan pertoqui, es pressuposten i delimiten per separat."
+        },
+        {
+          "question": "Quant triga la captació de clients d’energia solar comercial?",
+          "answer": "Depèn de la cobertura d’empreses, les respostes, la planificació d’inversions i la revisió tècnica. Separem les converses celebrades de les propostes i els contractes finals; no prometem un termini fix."
+        },
+        {
+          "question": "Quant costa captar clients d’energia solar comercial?",
+          "answer": "Consulta els nostres preus actuals i parla amb nosaltres de la zona, l’abast, les eines i el compromís mínim. Sense resultats reals no podem estimar amb rigor el cost per projecte signat."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "labels": {
+      "category": "Solaire pour les entreprises",
+      "service": "Prospection commerciale dans le solaire B2B",
+      "cta": "Évaluer ma zone d’intervention solaire",
+      "book": "Réserver un échange",
+      "related": "Ressources connexes",
+      "relatedEyebrow": "Poursuivre vos recherches",
+      "final": "Développez un portefeuille d’opportunités solaires que votre équipe pourra évaluer",
+      "finalLead": "Présentez votre zone d’intervention, vos critères de projet, votre capacité de réalisation et votre offre validée. Nous pouvons déterminer si une prospection B2B ciblée correspond à votre stratégie commerciale solaire.",
+      "price": "Périmètre et tarifs actuels",
+      "home": "Accueil",
+      "sections": "Sections de l’article",
+      "serviceKind": "Service sectoriel",
+      "view": "Voir le service",
+      "outbound": "Pour les installateurs et développeurs solaires B2B, découvrez comment nous recherchons les entreprises, identifions les décideurs et qualifions les prochaines étapes."
+    },
+    "page": {
+      "route": "/industries/commercial-solar-lead-generation/",
+      "title": "Prospection solaire B2B et prise de rendez-vous | Beespoke",
+      "description": "Prospection par e-mail et LinkedIn pour les installateurs solaires commerciaux et industriels. Qualifiez les rendez-vous, pas les contacts résidentiels.",
+      "heading": "Prospection commerciale pour les installateurs et développeurs solaires B2B",
+      "eyebrow": "Pour les acteurs établis du solaire commercial et industriel",
+      "lead": "Beespoke recherche les sites commerciaux et les décideurs d’entreprises dans votre zone d’intervention, prépare une prospection personnalisée par e-mail et LinkedIn, qualifie les réponses et transmet les prochaines étapes convenues à votre équipe commerciale. Nous visons les opportunités solaires commerciales et industrielles, et non les contacts résidentiels partagés ni les études techniques de sites.",
+      "secondary": "Découvrir notre processus de qualification",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "À qui s’adresse ce service ?",
+          "body": "<p>Notre service de prospection gérée s’adresse aux installateurs et développeurs établis dans le solaire commercial et industriel (C&amp;I), notamment les prestataires d’ingénierie, d’approvisionnement et de construction (EPC). Vous devez disposer d’une expérience pertinente, d’une zone d’intervention et d’un profil de projet définis, des qualifications nécessaires et d’une capacité d’évaluation et de réalisation. Votre équipe détermine les solutions d’ingénierie, de financement ou d’installation qu’elle propose réellement.</p><p>Un installateur spécialisé dans les toitures d’une zone de desserte électrique a besoin d’une liste différente de celle d’un développeur intervenant sur des portefeuilles industriels multisites. Nous excluons les acteurs exclusivement résidentiels, les développeurs uniquement dédiés aux grandes centrales et les entreprises hors des capacités convenues.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Qui décide d’un projet solaire commercial ?",
+          "body": "<p>Nous étudions l’entreprise et le site, puis identifions le circuit de décision pertinent. Le propriétaire du bâtiment, son exploitant et l’acheteur de l’électricité peuvent être des organisations différentes.</p><ul><li><strong>Sites industriels et de production :</strong> dirigeants, responsables des opérations et des installations, équipes financières évaluant les projets énergétiques.</li><li><strong>Entrepôts, stockage frigorifique et distribution :</strong> responsables des opérations, de l’énergie ou des finances au niveau d’un site ou d’un portefeuille, selon l’occupation réelle, la consommation et les caractéristiques du bâtiment.</li><li><strong>Propriétaires immobiliers commerciaux et gestionnaires d’actifs :</strong> décideurs qui contrôlent la toiture et coordonnent les locataires, les acheteurs d’électricité et les autres parties prenantes.</li></ul><p>Les agrandissements, rénovations de toiture ou projets d’efficacité énergétique annoncés publiquement peuvent aider à prioriser la recherche. Ils ne prouvent pas qu’une entreprise souhaite installer du solaire, dispose d’une toiture adaptée ou a validé un budget.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Comment fonctionne la prospection solaire B2B",
+          "body": "<ol><li><strong>Définir la campagne :</strong> convenir avec votre équipe de la zone d’intervention, des types de projet, des capacités, de l’offre validée et des exclusions.</li><li><strong>Rechercher de vraies entreprises :</strong> identifier les sites et les contacts pertinents, puis noter la source et les incertitudes de chaque information utile.</li><li><strong>Préparer les messages :</strong> rédiger des e-mails de prospection et/ou des messages LinkedIn dans le périmètre convenu ; vérifier les listes et les textes avant lancement.</li><li><strong>Gérer les réponses :</strong> distinguer l’intérêt réel, les mises en relation internes, les consignes d’achat et les demandes de désinscription.</li><li><strong>Qualifier et transmettre :</strong> consigner le contexte confirmé par l’acheteur, le véritable circuit de décision et la prochaine étape convenue pour votre équipe commerciale.</li><li><strong>Améliorer :</strong> examiner séparément la pertinence des entreprises, les échanges effectivement tenus et la progression vers des études techniques ou des propositions.</li></ol><p>Beespoke assure la recherche et la prospection, pas le conseil structurel, électrique, financier ou réglementaire. Votre équipe réalise la découverte technique, l’étude du site, les propositions et l’ingénierie.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "Qu’est-ce qu’un rendez-vous solaire commercial qualifié ?",
+          "body": "<p>Nous convenons de critères avant la prospection. Un rendez-vous pertinent doit identifier un site professionnel ou un portefeuille immobilier réel dans votre zone, la fonction ou l’autorité du contact, son intérêt ou son calendrier déclaré, les éventuelles contraintes connues de propriété ou d’occupation, et son accord explicite pour un échange pertinent avec votre équipe.</p><p>Si l’information est disponible et que l’acheteur souhaite la partager, nous notons qui contrôle la toiture et le compte d’électricité, les accords existants, la consommation électrique indicative et le calendrier des travaux envisagés. Les inconnues restent des inconnues. Une surface de toiture ou un intitulé de poste ne démontre ni la faisabilité ni le pouvoir de décision.</p><ul><li>Une fiche contact n’est pas une opportunité qualifiée.</li><li>Une mise en relation, un rendez-vous réservé et un rendez-vous tenu sont des résultats différents.</li><li>Une étude de site, une proposition et un projet signé constituent encore d’autres étapes.</li></ul><p>Votre équipe technique valide l’état de la toiture, sa compatibilité structurelle et électrique, les exigences du fournisseur d’électricité, l’économie énergétique, le financement et les autorisations. Aucun projet, aucune économie et aucun volume de rendez-vous ne sont garantis.</p>"
+        },
+        {
+          "id": "difference",
+          "h": "Contacts solaires partagés ou prospection B2B gérée",
+          "body": "<p>Les plateformes de contacts solaires peuvent revendre les demandes et les recherches génériques attirent souvent des particuliers. Nous recherchons plutôt les entreprises correspondant à votre offre commerciale, puis contactons les personnes susceptibles de participer à une décision professionnelle. Nous ne vendons pas de listes de propriétaires de logements, de demandes de sites non vérifiées ni d’installations garanties.</p><p>Les recommandations, le marketing entrant et les relations existantes avec des partenaires peuvent rester utiles. La prospection gérée ajoute un moyen ciblé d’approcher des entreprises sélectionnées. Découvrez notre <a href=\"/fr/services/b2b-appointment-setting/\">service de prise de rendez-vous B2B</a>, la <a href=\"/fr/services/linkedin-lead-generation/\">prospection LinkedIn</a> et nos <a href=\"/fr/pricing/\">tarifs et périmètre actuels</a>.</p>"
+        },
+        {
+          "id": "evidence",
+          "h": "Pourquoi le site et l’acheteur doivent être qualifiés",
+          "body": "<p>Les projets solaires commerciaux concernent de véritables sites en activité. Par exemple, <a href=\"https://www.beauflor.us/en/Inspiration-and-tools/blog/beauflor-energizes-metro-atlantas-largest-generating-rooftop-solar-system\">l’annonce de Beauflor concernant son usine</a> décrit un projet solaire en toiture en Géorgie reposant sur un contrat d’approvisionnement en énergie solaire. <a href=\"https://www.raymondcorp.com/news/2024/raymond-implements-energy-storage-and-solar-energy-generating-system-at-distribution-warehouse\">L’annonce de The Raymond Corporation</a> présente du solaire et du stockage dans son entrepôt de distribution de New York.</p><p>Il s’agit d’exemples sectoriels indépendants, non de clients de Beespoke ou d’opportunités commerciales actuelles. Ils illustrent différents contextes immobiliers et opérationnels. Le <a href=\"https://www.energy.gov/cmei/femp/federal-distributed-energy-project-implementation-process-phase-3-project-validation\">guide de validation de projets du département américain de l’Énergie</a> et le <a href=\"https://www.nyserda.ny.gov/All-Programs/NY-Sun/On-site-Solar/Businesses/Solar-101-for-Businesses\">guide solaire pour entreprises de la NYSERDA</a> expliquent l’importance des conditions du site, des besoins électriques et des contraintes de bail ou de propriété. Il appartient à l’installateur, et non à une agence de prospection, d’évaluer ces éléments.</p>"
+        },
+        {
+          "id": "illustration",
+          "h": "Un exemple de prospection fondée sur la recherche",
+          "body": "<p>Supposons que votre équipe installe du solaire en toiture sur des sites industriels exploités par leurs propriétaires dans une région définie. Si une entreprise annonce publiquement un agrandissement, nous pouvons vérifier l’annonce, identifier le responsable des installations ou des opérations et demander si une étude des options énergétiques sur site est prévue. Nous n’affirmerions ni que sa toiture peut accueillir du solaire, ni qu’un projet générera un montant précis d’économies.</p><p>Si l’acheteur confirme son intérêt et accepte un échange, nous transmettons ce contexte exact et les questions restantes à votre équipe. En l’absence de projet ou de calendrier de décision, nous le notons. C’est un exemple de processus, non un résultat client.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vendez-vous des listes de contacts solaires commerciaux ?",
+          "answer": "Non. Nous proposons la recherche de comptes B2B, la prospection par e-mail et LinkedIn, la qualification des réponses et la transmission des prochaines étapes convenues, non une plateforme de revente de contacts résidentiels."
+        },
+        {
+          "question": "Pouvez-vous trouver des entreprises pour des projets solaires en toiture dans ma zone ?",
+          "answer": "Nous examinons d’abord votre zone d’intervention réelle, vos critères de projet, votre capacité de réalisation et vos exclusions. Nous évaluons ensuite si un ensemble d’entreprises pertinentes existe ; votre équipe technique doit confirmer la compatibilité des sites."
+        },
+        {
+          "question": "Pouvez-vous valider la faisabilité ou les économies d’un projet solaire ?",
+          "answer": "Non. Nous pouvons consigner le contexte et les questions transmis par l’acheteur. Vos professionnels qualifiés évaluent la toiture, les conditions électriques, les règles du fournisseur, l’économie du projet, le financement et les autorisations."
+        },
+        {
+          "question": "Quels canaux de prospection utilisez-vous ?",
+          "answer": "Les e-mails de prospection et LinkedIn dans le périmètre convenu par écrit. Les appels, lorsqu’ils sont appropriés, font l’objet d’un périmètre et d’un devis séparés."
+        },
+        {
+          "question": "Combien de temps prend la prospection dans le solaire commercial ?",
+          "answer": "Cela dépend de la couverture des entreprises, des réponses, de la planification des investissements et de l’évaluation technique. Nous distinguons les échanges tenus, les propositions et les contrats conclus ; aucun délai fixe n’est promis."
+        },
+        {
+          "question": "Combien coûte la prospection solaire commerciale ?",
+          "answer": "Consultez nos tarifs actuels et discutez de votre zone, du périmètre, des outils et de l’engagement minimal. Sans résultats réels, le coût par projet signé ne peut pas être estimé de manière fiable."
+        }
+      ]
+    }
+  }
+}
