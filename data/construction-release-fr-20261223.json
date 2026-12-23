@@ -1,0 +1,151 @@
+{
+  "labels": {
+    "category": "Construction de bâtiments professionnels",
+    "service": "Prospection pour les entreprises de construction commerciale",
+    "guide": "Trouver des projets de construction avant les appels d’offres",
+    "cta": "Évaluer ma zone d’intervention",
+    "book": "Réserver un échange",
+    "related": "Ressources connexes",
+    "relatedEyebrow": "Poursuivre vos recherches",
+    "final": "Développez un portefeuille de projets compatible avec votre capacité",
+    "finalLead": "Présentez votre zone d’intervention, vos références, votre seuil de projet et votre capacité de chiffrage. Nous pourrons évaluer la pertinence de la prospection ciblée.",
+    "price": "Périmètre et tarifs actuels",
+    "home": "Accueil",
+    "sections": "Sections de l’article",
+    "serviceKind": "Service sectoriel",
+    "guideKind": "Guide",
+    "read": "Lire le guide",
+    "view": "Voir le service",
+    "outbound": "Pour les entreprises générales et de conception-réalisation, découvrez comment identifier les maîtres d’ouvrage et qualifier les échanges en amont des travaux.",
+    "adjacent": "Si votre entreprise prend en charge l’ensemble du chantier, découvrez notre prospection dans la construction commerciale.",
+    "trades": [
+      "Toitures de bâtiments professionnels",
+      "Peinture de bâtiments professionnels",
+      "Solaire pour les professionnels",
+      "Nettoyage professionnel"
+    ],
+    "tradeIntro": "Si vous intervenez sur un lot spécialisé plutôt que sur l’ensemble du chantier, ces approches dédiées peuvent être plus adaptées."
+  },
+  "pages": [
+    {
+      "route": "/industries/commercial-construction-lead-generation/",
+      "title": "Prospection commerciale pour les entreprises de construction | Beespoke",
+      "description": "Contactez des maîtres d’ouvrage privés par e-mail B2B et LinkedIn. Qualifiez les échanges concernant les projets avant les appels d’offres.",
+      "heading": "Prospection commerciale pour les entreprises générales de construction",
+      "eyebrow": "Pour les entreprises établies de construction de bâtiments commerciaux et industriels",
+      "lead": "Beespoke recherche les entreprises privées de votre territoire, identifie les responsables de projets immobiliers, prépare des messages personnalisés par e-mail et LinkedIn, qualifie les réponses et transmet les échanges convenus à votre équipe. Nous ne vendons ni contacts de particuliers ni listes d’appels d’offres.",
+      "secondary": "Découvrir nos critères de qualification",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "À qui s’adresse ce service ?",
+          "body": "<p>Aux entreprises générales et aux entreprises de conception-réalisation disposant des qualifications, autorisations et assurances nécessaires, de références pertinentes et d’une capacité de chiffrage. Nous convenons de la zone, de la taille minimale et des types de chantier : extensions industrielles, aménagements de locaux, entrepôts ou autres bâtiments privés non résidentiels. Le résidentiel seul et les travaux hors capacité ne sont pas adaptés.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Qui commande des travaux de construction commerciale ?",
+          "body": "<ul><li><strong>Propriétaires industriels :</strong> les services maintenance, exploitation ou direction d’usine peuvent identifier le besoin ; la finance ou le propriétaire peut l’approuver.</li><li><strong>Propriétaires et promoteurs :</strong> les équipes développement ou gestion d’actifs peuvent organiser constructions, réhabilitations et aménagements.</li><li><strong>Exploitants multisites :</strong> les équipes expansion et installations organisent ouvertures ou améliorations, parfois avec validation centralisée.</li></ul><p>Nous recherchons l’entité réellement responsable. Une annonce d’expansion ne démontre ni chantier disponible, ni financement, ni insatisfaction envers le prestataire actuel.</p>"
+        },
+        {
+          "id": "routes",
+          "h": "Se positionner en amont sans contourner les règles",
+          "body": "<p>La conception-réalisation peut faire intervenir l’entreprise générale dès les premières étapes. <a href=\"https://dbia.org/what-is-design-build/\">DBIA</a> explique ce modèle et le guide <a href=\"https://www.aia.org/resource-center/primer-project-delivery-terms\">AIA/AGC</a> le distingue d’autres modes de réalisation. Le stade du projet, les règles applicables et le maître d’ouvrage déterminent si un échange est approprié.</p><p><a href=\"https://www.eastandwestbrook.com/projects/building-for-the-future-of-advanced-manufacturing\">East &amp; Westbrook / C&amp;S Machine &amp; Manufacturing</a> présente un projet industriel depuis la phase préparatoire jusqu’à son achèvement ; <a href=\"https://omegaconstruction.com/omega-construction-selected-as-general-contractor-for-ncfi-polyurethanes-expansion/\">Omega / NCFI</a> confirme une autre sélection d’entreprise de conception-réalisation. Ces exemples ne précisent pas l’origine commerciale du chantier et ne sont pas des opportunités ouvertes. Respectez les demandes de qualifications, les consultations, le référencement et les procédures formelles d’appel d’offres.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Comment fonctionne notre prospection",
+          "body": "<ol><li>Définir vos capacités, votre territoire, le chantier minimal viable et les ressources de chiffrage.</li><li>Rechercher comptes, signaux publics, propriété et modes de consultation ; noter sources et inconnues.</li><li>Préparer des messages individuels par e-mail et LinkedIn et convenir des textes et canaux avant lancement.</li><li>Gérer réponses, mises en relation, référencement et oppositions.</li><li>Confirmer périmètre, calendrier, rôle de l’interlocuteur et prochaine étape convenue ; transmettre à votre équipe.</li><li>Suivre rendez-vous qualifiés effectivement tenus, chiffrages et contribution des chantiers remportés.</li></ol><p>Les choix techniques, de sécurité, de prix et d’exécution relèvent de l’entreprise de construction.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "Qu’est-ce qu’un rendez-vous qualifié ?",
+          "body": "<p>Nous convenons de critères : propriétaire ou exploitant réel, territoire, type de chantier, stade, responsabilité et mode de consultation, besoin ou calendrier déclaré par le prospect, accord explicite sur une prochaine étape pertinente. Les inconnues restent des inconnues.</p><p>Un contact, une mise en relation, une demande de référencement, une invitation à soumissionner, un rendez-vous pris ou tenu, un devis et un marché signé sont des étapes distinctes. Nous ne garantissons ni rendez-vous, ni attribution, ni chiffre d’affaires.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Exemples externes de prospection dans la construction",
+          "body": "<p>Le cas publié par <a href=\"https://www.abstraktmg.com/case-study/noble-building-development-construction-appointment-setting/\">Abstrakt / Noble Building Development</a> décrit un programme multicanal s’adressant aux responsables maintenance, usine, finance et propriétaires au sujet d’extensions ou de rénovations. <a href=\"https://brollymarketing.co.uk/sectors/construction/\">Brolly Marketing / Hawes Construction Group</a> présente un programme LinkedIn ciblé et le témoignage d’une dirigeante sur les rendez-vous qualifiés. Il s’agit de récits d’autres prestataires, non de résultats vérifiés de Beespoke, de preuves fondées uniquement sur l’e-mail ou de prévisions.</p>"
+        },
+        {
+          "id": "economics",
+          "h": "Prospection externalisée ou bases de données de projets ?",
+          "body": "<p>Les portails d’appels d’offres et recommandations fournissent des signaux utiles. Une liste ne prouve pas qu’un marché est accessible. La prospection externalisée recherche des échanges pertinents selon les voies autorisées. Comparez le coût d’acquisition à la contribution supplémentaire après coûts de réalisation, non au chiffre d’affaires total. Exemple hypothétique : un investissement de 4 500 euros nécessite 22 500 euros de ventes avec une contribution de 20 %, ou 15 000 à 30 %, avant autres coûts. Ce ne sont ni des tarifs ni des marges types. Consultez le <a href=\"/fr/pricing/\">périmètre et les tarifs actuels</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Qu’est-ce que la prospection commerciale dans la construction ?",
+          "answer": "La recherche d’entreprises et d’interlocuteurs responsables de chantiers privés afin d’ouvrir des échanges pertinents, plutôt que vendre des contacts ou des listes d’appels d’offres."
+        },
+        {
+          "question": "Pouvez-vous trouver des projets avant les appels d’offres ?",
+          "answer": "Nous examinons les signaux et interrogeons le maître d’ouvrage sur son processus. Ils ne prouvent pas qu’un chantier est disponible et ne remplacent pas les procédures obligatoires."
+        },
+        {
+          "question": "Garantissez-vous des marchés ?",
+          "answer": "Non. Nous qualifions les échanges et suivons leur évolution ; l’entreprise évalue, soumissionne et remporte les marchés."
+        },
+        {
+          "question": "Est-ce adapté aux sous-traitants ?",
+          "answer": "Les lots spécialisés ont des interlocuteurs et modalités différents. Une stratégie spécifique au métier est préférable."
+        }
+      ]
+    },
+    {
+      "route": "/guides/how-to-find-commercial-construction-projects-before-bidding/",
+      "title": "Comment trouver des projets de construction avant les appels d’offres | Beespoke",
+      "description": "Guide pratique pour identifier les signaux, maîtres d’ouvrage, circuits de consultation et critères de qualification avant de soumissionner.",
+      "heading": "Comment trouver des projets de construction commerciale avant les appels d’offres",
+      "eyebrow": "Guide pour les entreprises générales et de conception-réalisation",
+      "lead": "Commencez par les entreprises dont les bâtiments et les projets correspondent à vos capacités. Recherchez les signaux publics, identifiez le propriétaire et l’exploitant, demandez comment les entreprises sont choisies et ne retenez que les prochaines étapes confirmées. Une annonce ne constitue pas un marché accessible.",
+      "secondary": "Utiliser la liste de qualification",
+      "anchor": "checklist",
+      "sections": [
+        {
+          "id": "signals",
+          "h": "Où repérer les premiers signaux ?",
+          "body": "<ul><li>Annonces d’expansion, nouveaux sites et actualités : vérifiez la date, le bâtiment et l’entité ; une entreprise peut déjà être sélectionnée.</li><li>Autorisations, demandes d’urbanisme et bases de données : utiles pour orienter la recherche, mais elles ne prouvent ni budget, ni disponibilité, ni autorisation de prospecter.</li><li>Agents immobiliers, architectes, ingénieurs et clients : demandez des introductions permises, jamais de renseignements confidentiels.</li></ul><p>Consignez source, date, fait exact et incertitude. Filtrez territoire, type de chantier, seuil viable et capacité réelle.</p>"
+        },
+        {
+          "id": "route",
+          "h": "Comprendre le mode de consultation du maître d’ouvrage",
+          "body": "<p>Identifiez le décideur : propriétaire, exploitant, promoteur ou équipe de conception. <a href=\"https://dbia.org/what-is-design-build/\">DBIA</a> et <a href=\"https://www.aia.org/resource-center/primer-project-delivery-terms\">AIA/AGC</a> présentent différents modes de réalisation ; la conception-réalisation peut faire intervenir l’entreprise plus tôt qu’une consultation après conception. Posez la question. <a href=\"https://omegaconstruction.com/omega-construction-selected-as-general-contractor-for-ncfi-polyurethanes-expansion/\">Omega / NCFI</a> et <a href=\"https://www.eastandwestbrook.com/projects/building-for-the-future-of-advanced-manufacturing\">East &amp; Westbrook / C&amp;S Machine &amp; Manufacturing</a> illustrent des projets industriels avec une entreprise déjà choisie, non des opportunités ouvertes ou une preuve de prospection.</p>"
+        },
+        {
+          "id": "outreach",
+          "h": "Poser une question utile au bon interlocuteur",
+          "body": "<p>En industrie, demandez au service installations ou à la direction d’usine qui coordonne la phase préparatoire et si la finance doit intervenir. En promotion, identifiez le responsable du développement ou du référencement. Suivez un seul circuit par entreprise, respectez les oppositions et ne contournez aucune procédure formelle.</p><p><strong>Exemple fictif, non résultat client :</strong> un industriel annonce une nouvelle ligne de production sans mentionner de travaux. Message possible : « J’ai vu votre annonce concernant la nouvelle ligne. Nous réalisons des extensions industrielles dans cette région. Si vous envisagez des modifications de vos bâtiments, qui coordonne les études préalables ou le référencement des entreprises ? Je peux vous transmettre des références pertinentes. »</p><p>N’affirmez ni travaux confirmés, ni budget, ni insatisfaction envers un prestataire. En l’absence de besoin, clôturez l’échange avec respect.</p>"
+        },
+        {
+          "id": "checklist",
+          "h": "Liste de qualification d’un échange en amont",
+          "body": "<ol><li>Site, propriétaire ou exploitant et zone.</li><li>Périmètre compatible avec votre expérience et capacité.</li><li>Stade : étude, conception, consultation, marché attribué ou absence de projet.</li><li>Interlocuteur et voie de consultation autorisée.</li><li>Besoin et calendrier exprimés ; budget seulement s’il est déclaré.</li><li>Prochaine étape explicite : réunion, référencement ou visite autorisée.</li></ol><p>Suivez séparément la mise en relation et la tenue du rendez-vous. Une invitation à soumissionner ou un devis n’est pas un marché signé.</p>"
+        },
+        {
+          "id": "measurement",
+          "h": "Mesurer le progrès commercial",
+          "body": "<p>Suivez comptes réellement éligibles contactés, réponses pertinentes, rendez-vous qualifiés tenus, invitations à soumissionner, offres et contribution des chantiers remportés. Exemple arithmétique : 300 comptes, 6 rendez-vous tenus et 2 invitations correspondent à 2 % et 0,67 %. Ce sont des hypothèses, non des performances attendues. Évaluez le cycle réel et la capacité de chiffrage. Bases de données, recommandations et prospection externalisée remplissent des fonctions différentes.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Où chercher des projets de construction en amont ?",
+          "answer": "Annonces des propriétaires, autorisations, actualités et recommandations professionnelles. Vérifiez le besoin et le circuit de consultation autorisé."
+        },
+        {
+          "question": "Qui contacter ?",
+          "answer": "Le responsable installations, investissement ou développement. Confirmez qui décide et comment sont sélectionnées les entreprises."
+        },
+        {
+          "question": "Comment obtenir des travaux sans appel d’offres ?",
+          "answer": "Certains propriétaires privés sélectionnent sur qualifications ou propositions de conception-réalisation. Respectez toujours les procédures applicables."
+        },
+        {
+          "question": "Une base de données de projets suffit-elle ?",
+          "answer": "Non. Elle fournit des signaux, sans garantir l’éligibilité, un échange, un budget ou un marché signé."
+        }
+      ]
+    }
+  ]
+}

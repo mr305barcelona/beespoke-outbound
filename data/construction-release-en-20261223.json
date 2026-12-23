@@ -1,0 +1,152 @@
+{
+  "labels": {
+    "category": "Commercial construction",
+    "service": "Commercial construction lead generation",
+    "guide": "Find commercial construction projects before bidding",
+    "cta": "Review my construction territory",
+    "book": "Book a conversation",
+    "related": "Related resources",
+    "relatedEyebrow": "Continue researching",
+    "final": "Build a construction pipeline your estimating team can handle",
+    "finalLead": "Bring your territory, project experience, minimum viable contract profile and capacity. We can assess whether targeted outbound is appropriate.",
+    "price": "Current scope and pricing",
+    "home": "Home",
+    "sections": "Article sections",
+    "serviceKind": "Industry service",
+    "guideKind": "Guide",
+    "read": "Read guide",
+    "view": "View service",
+    "outbound": "For commercial general contractors and design-build firms, explore how we research owners and qualify preconstruction conversations.",
+    "adjacent": "If your firm delivers the broader construction contract, explore our commercial construction prospecting service.",
+    "trades": [
+      "Commercial roofing",
+      "Commercial painting",
+      "Commercial solar",
+      "Commercial cleaning"
+    ],
+    "tradeIntro": "If you sell a specialist scope rather than a general contract, these dedicated approaches may be a better fit.",
+    "baseGuide": "Commercial construction lead generation"
+  },
+  "pages": [
+    {
+      "route": "/industries/commercial-construction-lead-generation/",
+      "title": "Commercial Construction Lead Generation & Appointment Setting | Beespoke",
+      "description": "Reach relevant private commercial project owners before bidding through researched B2B email and LinkedIn prospecting. Qualify construction conversations.",
+      "heading": "Commercial construction lead generation for general contractors and design-build",
+      "eyebrow": "For established commercial and industrial contractors",
+      "lead": "Beespoke researches private commercial and industrial accounts in your territory, identifies the people responsible for building projects, prepares personalized cold email and LinkedIn outreach, qualifies replies and hands agreed preconstruction conversations to your team. We do not sell homeowner leads or lists of bid opportunities.",
+      "secondary": "See how we qualify meetings",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "Who this service is for",
+          "body": "<p>We work with established general contractors and design-build firms with appropriate licensing and insurance, experience in relevant projects and an estimating team with capacity. Agree your territory, project size and actual capabilities: industrial expansions, commercial fit-outs, warehouse construction or other private nonresidential projects. Residential-only companies, unproven services and projects beyond your capacity are not a fit.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Who commissions commercial construction?",
+          "body": "<ul><li><strong>Manufacturing and industrial owners:</strong> plant management, facilities or operations may identify the need; finance or ownership may authorize investment.</li><li><strong>Commercial property owners and developers:</strong> development or asset teams may plan new buildings, repositioning or tenant improvements; clarify who controls construction procurement.</li><li><strong>Multi-site operators:</strong> expansion or facilities teams may coordinate openings or upgrades, with a central approval process.</li></ul><p>We research the entity responsible for the project, not just titles. A facility announcement is a reason to investigate, not proof of available work, funding or dissatisfied suppliers.</p>"
+        },
+        {
+          "id": "routes",
+          "h": "Start before bids, without bypassing procurement",
+          "body": "<p>Owners may select a design-build contractor through qualifications, proposals and other selection processes. <a href=\"https://dbia.org/what-is-design-build/\">DBIA</a> explains the design-build model; the <a href=\"https://www.aia.org/resource-center/primer-project-delivery-terms\">AIA/AGC</a> primer distinguishes it from design-bid-build and construction management approaches. Procurement rules, project stage and the owner’s preference determine when a conversation is appropriate.</p><p><a href=\"https://www.eastandwestbrook.com/projects/building-for-the-future-of-advanced-manufacturing\">East &amp; Westbrook’s C&amp;S Machine &amp; Manufacturing project</a> describes involvement from preconstruction through completion of a manufacturing facility; <a href=\"https://omegaconstruction.com/omega-construction-selected-as-general-contractor-for-ncfi-polyurethanes-expansion/\">Omega’s NCFI expansion announcement</a> confirms a design-build contractor selection. Neither report establishes how those opportunities were sourced. They show that real owners commission such work, not that those projects are still available.</p><p>Respect RFQs, RFPs, prequalification, incumbent procurement restrictions and public tender rules. Outreach never replaces formal eligibility or bidding requirements.</p>"
+        },
+        {
+          "id": "process",
+          "h": "How our construction appointment setting works",
+          "body": "<ol><li>Define capabilities, geography, minimum worthwhile project and estimating capacity.</li><li>Research accounts, public project signals, ownership and purchasing routes; record sources and unknowns.</li><li>Prepare individual cold email and LinkedIn messages and agree copy and channels before launch.</li><li>Manage replies, referrals, vendor qualification steps and opt-outs.</li><li>Confirm buyer-stated scope, timing, role and an agreed next step; hand off to your own sales or preconstruction team.</li><li>Review held qualified meetings, estimating progress and won contribution over time; refine by buyer and project type.</li></ol><p>Your contractor team makes technical, safety, pricing and delivery decisions.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "What counts as a qualified construction meeting?",
+          "body": "<p>Agree a scorecard covering the actual owner or operator, project geography, relevant work type, project stage, authority and procurement route, buyer-stated need or timing, and explicit agreement to a worthwhile conversation. Unknowns stay unknown. A named contact is not a lead; a referral, vendor application, invitation to bid, booked call, held qualified discovery, estimate and signed contract are different stages.</p><p>We report real buyer statements, not assumed budgets, and do not guarantee meeting numbers, contract awards or revenue.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Is outsourced construction prospecting a real route?",
+          "body": "<p>Two independent provider-published examples describe this approach. <a href=\"https://www.abstraktmg.com/case-study/noble-building-development-construction-appointment-setting/\">Abstrakt’s Noble Building Development case study</a> describes a multi-channel program involving contact with plant and maintenance managers, finance leaders and owners about expansions and remodeling. <a href=\"https://brollymarketing.co.uk/sectors/construction/\">Brolly Marketing’s Hawes Construction Group example</a> describes a targeted LinkedIn program and a director’s report of qualified meetings. These are other providers’ accounts, not verified Beespoke results, not email-only proof and not forecasts.</p><p>For your campaign, judge actual held conversations and their progression rather than another contractor’s outcome.</p>"
+        },
+        {
+          "id": "economics",
+          "h": "Managed outreach versus construction project databases",
+          "body": "<p>Bid databases and referrals can be useful sources of project clues and formal opportunities. Lists alone do not prove the project is suitable, open to your firm or likely to close. Managed outbound develops relevant owner conversations in an agreed territory, before or alongside formal procurement where permitted.</p><p>Compare acquisition costs with incremental contribution after delivery costs, not total contract revenue. If an illustrative investment were $4,500 and contribution were 20%, $22,500 in incremental revenue would recover it before other costs; at 30%, $15,000. These are hypothetical inputs, not a quoted price or typical margins. See <a href=\"/pricing/\">current scope and pricing</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "What is commercial construction lead generation?",
+          "answer": "Researching and contacting relevant private business owners and their building decision-makers to establish legitimate construction conversations. It is not simply selling contact records or tenders."
+        },
+        {
+          "question": "Can you find commercial construction projects before bidding?",
+          "answer": "We can identify relevant accounts and investigate early project signals, then ask about the owner’s process. No signal proves an available project; formal procurement requirements remain in force."
+        },
+        {
+          "question": "Do you guarantee contracts or projects?",
+          "answer": "No. We qualify agreed conversations and report their progress; the contractor evaluates, bids and wins work."
+        },
+        {
+          "question": "Can subcontractors use this service?",
+          "answer": "The general contractor campaign focuses on owners and design-build opportunities. Specialist trades have different buying routes and should use a tailored approach."
+        }
+      ]
+    },
+    {
+      "route": "/guides/how-to-find-commercial-construction-projects-before-bidding/",
+      "title": "How to Find Commercial Construction Projects Before Bidding | Beespoke",
+      "description": "A practical guide to early commercial project signals, owner contacts, procurement routes, discovery questions and qualified construction opportunities.",
+      "heading": "How to find commercial construction projects before bidding",
+      "eyebrow": "Practical guide for general contractors and design-build firms",
+      "lead": "Start with companies whose buildings and plans fit your capabilities. Research public clues, identify who operates and owns the site, ask how construction partners are selected, and only treat a buyer-confirmed next step as an opportunity. Do not confuse an announcement or list entry with a project you can win.",
+      "secondary": "Use the qualification checklist",
+      "anchor": "checklist",
+      "sections": [
+        {
+          "id": "signals",
+          "h": "Find signals before searching for bid invitations",
+          "body": "<ul><li>Expansion plans, company announcements and new locations: check date, site and business entity; the contractor may already be selected.</li><li>Planning applications, permits and project databases: useful for identifying projects or owners, not for inferring budget, permission to solicit or tender status.</li><li>Commercial brokers, architects, engineers and existing clients: ask about permitted introductions and procurement routes; avoid requests for confidential details.</li></ul><p>Record the source URL, date, exact claim and uncertainty. Filter by territory, project type, minimum viable scope, evidence of your capability and available estimator capacity.</p>"
+        },
+        {
+          "id": "route",
+          "h": "Map the owner’s procurement route",
+          "body": "<p>Check whether an existing design team, property manager, developer or operator controls selection. <a href=\"https://dbia.org/what-is-design-build/\">DBIA</a> and the <a href=\"https://www.aia.org/resource-center/primer-project-delivery-terms\">AIA/AGC</a> project-delivery primer describe different selection routes. A design-build arrangement may bring a contractor in early; conventional design-bid-build may require competitive tender after the design. Ask rather than assume.</p><p><a href=\"https://omegaconstruction.com/omega-construction-selected-as-general-contractor-for-ncfi-polyurethanes-expansion/\">Omega’s NCFI expansion announcement</a> and <a href=\"https://www.eastandwestbrook.com/projects/building-for-the-future-of-advanced-manufacturing\">East &amp; Westbrook’s C&amp;S Machine &amp; Manufacturing project</a> illustrate private industrial projects with selected contractors, not live opportunities or evidence of outbound sourcing.</p>"
+        },
+        {
+          "id": "outreach",
+          "h": "Reach the right person with a useful question",
+          "body": "<p>For industrial expansions, ask the facilities or plant team who coordinates preconstruction and whether finance or ownership should join. For commercial developments, look for the person responsible for development or vendor qualification. Use one accountable contact path per organization; follow opt-outs and avoid bypassing formal procurement.</p><p><strong>Fictional example, not a client result:</strong> A regional contractor sees a manufacturer announce plans for a new production line. The source does not say a building is planned. A suitable message might ask: “I saw your new production-line announcement. We work on industrial expansions in this region. If building changes are being considered, who handles preconstruction or contractor qualification? Happy to send relevant project examples.”</p><p>No claim of confirmed expansion, budget, technical fit or incumbent dissatisfaction is made. If there is no project, close the loop respectfully.</p>"
+        },
+        {
+          "id": "checklist",
+          "h": "Qualification checklist for a preconstruction conversation",
+          "body": "<ol><li>Actual site, owner/operator and territory fit.</li><li>Scope that matches documented contractor experience; capacity to assess it.</li><li>Stage: investigation, design, procurement, existing award or no project.</li><li>Decision-making role and approved purchasing route.</li><li>Need and timing stated by the buyer; budget recorded only if stated.</li><li>Explicit agreed next step, e.g. a preconstruction call, vendor registration or approved site review.</li></ol><p>Record the next action separately from meeting attendance. A procurement referral is a useful outcome but not a booked discovery. A signed contract is not established by an estimate.</p>"
+        },
+        {
+          "id": "measurement",
+          "h": "Measure the pipeline, not the list size",
+          "body": "<p>Track contacted eligible accounts, meaningful replies, held qualified conversations, invitations to bid, submitted proposals and won contribution. For example, 300 eligible accounts with 6 held qualified conversations and 2 invitations to bid is 2% held-conversation rate and 0.67% bid-invitation rate. This is hypothetical arithmetic, not expected performance. Assess workload and outcomes over a realistic sales cycle.</p><p>Project databases, referrals and managed outbound support different stages of the pipeline. If prospect research and reply qualification are consuming estimating time, a managed service can take on those agreed tasks while your team retains technical and procurement responsibility.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Where can I find early commercial construction projects?",
+          "answer": "Look at public owner announcements, planning and permit databases, development news and professional referrals. Verify whether the owner still needs a contractor and whether contact is permitted."
+        },
+        {
+          "question": "Who should I contact about upcoming building projects?",
+          "answer": "Start with the business owner or team responsible for facilities, capital projects or development. Confirm the actual decision-maker and selection process; do not assume authority from a title."
+        },
+        {
+          "question": "How do I find construction work without bidding?",
+          "answer": "Some private owners select based on qualifications or design-build proposals rather than open competitive bidding. Ask about their valid process; never evade formal tender, licensing or procurement rules."
+        },
+        {
+          "question": "Are construction project databases enough?",
+          "answer": "No. They provide research signals and listings, not guaranteed eligibility, a conversation, a budget or a signed contract."
+        }
+      ]
+    }
+  ]
+}

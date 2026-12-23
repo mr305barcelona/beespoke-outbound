@@ -1,0 +1,151 @@
+{
+  "labels": {
+    "category": "Construcció comercial",
+    "service": "Captació de clients per a la construcció comercial",
+    "guide": "Com trobar projectes de construcció comercial abans de licitar",
+    "cta": "Avaluar la meva zona d’activitat",
+    "book": "Reservar una conversa",
+    "related": "Recursos relacionats",
+    "relatedEyebrow": "Continua investigant",
+    "final": "Construeix una cartera de projectes que el teu equip pugui atendre",
+    "finalLead": "Explica’ns la zona, l’experiència, el perfil mínim d’obra i la capacitat de preparar pressupostos. Podrem avaluar si la prospecció directa encaixa.",
+    "price": "Abast i preus actuals",
+    "home": "Inici",
+    "sections": "Seccions de l’article",
+    "serviceKind": "Servei sectorial",
+    "guideKind": "Guia",
+    "read": "Llegir guia",
+    "view": "Veure servei",
+    "outbound": "Per a contractistes generals i empreses de disseny i construcció, expliquem com identificar propietaris i qualificar converses prèvies a l’obra.",
+    "adjacent": "Si la teva empresa assumeix l’obra completa, consulta la nostra prospecció per a construcció comercial.",
+    "trades": [
+      "Cobertes comercials",
+      "Pintura comercial",
+      "Energia solar comercial",
+      "Neteja comercial"
+    ],
+    "tradeIntro": "Si vens un servei especialitzat en lloc d’assumir l’obra completa, aquests enfocaments específics poden encaixar millor."
+  },
+  "pages": [
+    {
+      "route": "/industries/commercial-construction-lead-generation/",
+      "title": "Captació de clients per a la construcció comercial | Beespoke",
+      "description": "Contacta amb propietaris de projectes privats mitjançant prospecció B2B per correu i LinkedIn. Qualifica converses abans de licitar.",
+      "heading": "Captació de clients per a contractistes de construcció comercial",
+      "eyebrow": "Per a empreses consolidades de construcció comercial i industrial",
+      "lead": "Beespoke investiga empreses privades de la teva zona, identifica les persones responsables de projectes immobiliaris, prepara missatges personalitzats per correu i LinkedIn, qualifica les respostes i trasllada les converses acordades al teu equip. No venem contactes residencials ni llistes de licitacions.",
+      "secondary": "Consulta com qualifiquem les reunions",
+      "anchor": "qualification",
+      "sections": [
+        {
+          "id": "fit",
+          "h": "A qui s’adreça?",
+          "body": "<p>A contractistes generals i empreses de disseny i construcció amb llicències i assegurances adients, experiència demostrable i capacitat de preparar pressupostos. Acordem la zona, l’abast mínim i els tipus d’obra: ampliacions industrials, adequació de locals, naus o altres immobles privats no residencials. No encaixa amb obres residencials ni feines que superin la teva capacitat.</p>"
+        },
+        {
+          "id": "buyers",
+          "h": "Qui encarrega una obra comercial?",
+          "body": "<ul><li><strong>Propietaris industrials:</strong> manteniment, operacions o direcció de planta poden detectar una necessitat; finances o propietat poden aprovar-la.</li><li><strong>Propietaris i promotors:</strong> els equips de desenvolupament o gestió d’actius poden planificar obres noves, reformes o adequacions.</li><li><strong>Operadors amb diverses seus:</strong> els equips d’expansió o instal·lacions coordinen obertures i millores, sovint amb aprovació centralitzada.</li></ul><p>Investiguem l’entitat que té la responsabilitat real. Un anunci d’expansió no acredita una obra disponible, finançament ni insatisfacció amb un contractista actual.</p>"
+        },
+        {
+          "id": "routes",
+          "h": "Abans de licitar, sense eludir la contractació formal",
+          "body": "<p>El model de disseny i construcció integral permet incorporar el contractista en fases inicials. <a href=\"https://dbia.org/what-is-design-build/\">DBIA</a> explica aquest model i la guia de <a href=\"https://www.aia.org/resource-center/primer-project-delivery-terms\">AIA/AGC</a> el diferencia d’altres modalitats de contractació. La fase del projecte, les normes i la voluntat del propietari determinen si escau conversar.</p><p><a href=\"https://www.eastandwestbrook.com/projects/building-for-the-future-of-advanced-manufacturing\">East &amp; Westbrook / C&amp;S Machine &amp; Manufacturing</a> descriu un projecte industrial des de les fases prèvies fins al final; <a href=\"https://omegaconstruction.com/omega-construction-selected-as-general-contractor-for-ncfi-polyurethanes-expansion/\">Omega / NCFI</a> documenta una altra selecció de contractista de disseny i construcció. No expliquen l’origen comercial de l’encàrrec ni són oportunitats obertes. Respectem les sol·licituds de qualificació, propostes, homologacions i procediments formals de licitació.</p>"
+        },
+        {
+          "id": "process",
+          "h": "Com funciona la prospecció",
+          "body": "<ol><li>Definir capacitat, zona, obra mínima rendible i recursos de pressupostació.</li><li>Investigar empreses, indicis públics, propietat i vies de contractació, anotant fonts i incògnites.</li><li>Preparar missatges individuals per correu i LinkedIn i acordar canals i textos abans del llançament.</li><li>Gestionar respostes, referències, homologacions i baixes.</li><li>Confirmar abast, moment, funció de l’interlocutor i pas següent acordat; traslladar-ho al teu equip.</li><li>Revisar reunions celebrades i qualificades, pressupostos i contribució d’obres guanyades.</li></ol><p>Les decisions tècniques, de seguretat, preu i execució corresponen al contractista.</p>"
+        },
+        {
+          "id": "qualification",
+          "h": "Què és una reunió de construcció qualificada?",
+          "body": "<p>Acordem criteris: propietari o operador real, zona, tipus d’obra, fase, responsabilitat i via de contractació, necessitat o termini expressats pel comprador i acceptació explícita d’un pas útil. Les incògnites continuen sent incògnites.</p><p>Un contacte, una referència, una homologació, una invitació a licitar, una reunió reservada o celebrada, un pressupost i un contracte signat són fases diferents. No garantim reunions, adjudicacions ni ingressos.</p>"
+        },
+        {
+          "id": "proof",
+          "h": "Exemples externs de prospecció en construcció",
+          "body": "<p>El cas publicat per <a href=\"https://www.abstraktmg.com/case-study/noble-building-development-construction-appointment-setting/\">Abstrakt / Noble Building Development</a> descriu un programa multicanal que contacta amb responsables de planta, manteniment, finances i propietaris sobre ampliacions i reformes. <a href=\"https://brollymarketing.co.uk/sectors/construction/\">Brolly Marketing / Hawes Construction Group</a> presenta un programa selectiu de LinkedIn i el testimoni d’una directiva sobre reunions qualificades. Són relats d’altres proveïdors, no resultats verificats de Beespoke, proves exclusives de correu ni previsions.</p>"
+        },
+        {
+          "id": "economics",
+          "h": "Prospecció gestionada o bases de dades de projectes?",
+          "body": "<p>Els portals de licitacions i les referències poden aportar indicis. Una llista no demostra que l’obra estigui disponible per a la teva empresa. La prospecció gestionada busca converses pertinents per vies admeses. Compara el cost d’adquisició amb la contribució incremental després dels costos d’execució, no amb la facturació total. Exemple hipotètic: una inversió de 4.500 euros requereix 22.500 euros de vendes al 20% de contribució o 15.000 al 30%, abans d’altres costos. No són preus ni marges habituals. Consulta l’<a href=\"/ca/pricing/\">abast i els preus actuals</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Què és la captació de clients per a construcció comercial?",
+          "answer": "Investigar empreses i contactar amb responsables d’obres privades per obrir converses pertinents. No és vendre llistes de contactes o licitacions."
+        },
+        {
+          "question": "Podeu trobar projectes abans de licitar?",
+          "answer": "Investiguem indicis i preguntem pel procés del propietari. No acrediten una obra disponible ni substitueixen els requisits formals."
+        },
+        {
+          "question": "Garantiu contractes?",
+          "answer": "No. Qualifiquem converses i en seguim l’evolució; el contractista avalua, presenta l’oferta i guanya l’obra."
+        },
+        {
+          "question": "Serveix per a subcontractistes?",
+          "answer": "Els oficis especialitzats tenen interlocutors i processos diferents. Convé adaptar l’estratègia a cada especialitat."
+        }
+      ]
+    },
+    {
+      "route": "/guides/how-to-find-commercial-construction-projects-before-bidding/",
+      "title": "Com trobar projectes de construcció comercial abans de licitar | Beespoke",
+      "description": "Guia pràctica d’indicis, responsables, vies de contractació i criteris per qualificar projectes comercials abans de presentar ofertes.",
+      "heading": "Com trobar projectes de construcció comercial abans de licitar",
+      "eyebrow": "Guia per a contractistes generals i equips de disseny i construcció",
+      "lead": "Comença per empreses els immobles i plans de les quals encaixin amb les teves capacitats. Investiga indicis públics, identifica el propietari i l’operador, pregunta com seleccionen contractistes i registra només passos confirmats. Un anunci no equival a una obra que puguis guanyar.",
+      "secondary": "Consulta la llista de qualificació",
+      "anchor": "checklist",
+      "sections": [
+        {
+          "id": "signals",
+          "h": "On detectar indicis inicials",
+          "body": "<ul><li>Anuncis d’expansió, noves seus i activitat empresarial: comprova data, immoble i entitat; potser ja s’ha escollit contractista.</li><li>Permisos, sol·licituds urbanístiques i bases de dades: orienten la cerca, però no proven pressupost, disponibilitat ni permís per contactar.</li><li>Agents immobiliaris, arquitectes, enginyers i clients: demana referències permeses, mai informació confidencial.</li></ul><p>Anota font, data, afirmació exacta i incertesa. Filtra per zona, tipus de projecte, abast mínim i capacitat real.</p>"
+        },
+        {
+          "id": "route",
+          "h": "Identifica la via de contractació del propietari",
+          "body": "<p>Comprova si decideix el propietari, operador, promotor o equip de disseny. <a href=\"https://dbia.org/what-is-design-build/\">DBIA</a> i <a href=\"https://www.aia.org/resource-center/primer-project-delivery-terms\">AIA/AGC</a> descriuen diferents models; el disseny i construcció integral pot incorporar el contractista abans que una licitació posterior al disseny. Pregunta, no pressuposis. <a href=\"https://omegaconstruction.com/omega-construction-selected-as-general-contractor-for-ncfi-polyurethanes-expansion/\">Omega / NCFI</a> i <a href=\"https://www.eastandwestbrook.com/projects/building-for-the-future-of-advanced-manufacturing\">East &amp; Westbrook / C&amp;S Machine &amp; Manufacturing</a> mostren obres industrials amb contractista escollit, no oportunitats obertes ni prova d’origen comercial.</p>"
+        },
+        {
+          "id": "outreach",
+          "h": "Contacta amb una pregunta útil",
+          "body": "<p>En indústria, pregunta a instal·lacions o direcció de planta qui coordina les fases prèvies i si cal incorporar finances. En promocions, identifica el responsable de desenvolupament o homologació. Mantén una única via per empresa, respecta les baixes i mai eludeixis la contractació formal.</p><p><strong>Exemple fictici, no resultat d’un client:</strong> una empresa anuncia una línia de producció, sense mencionar obres. Un missatge prudent seria: «He vist el vostre anunci sobre la nova línia. Treballem en ampliacions industrials en aquesta zona. Si valoreu canvis a les instal·lacions, qui coordina les fases prèvies a l’obra o l’homologació de contractistes? Puc compartir exemples d’obres pertinents».</p><p>No s’afirma que hi hagi obra, pressupost ni insatisfacció amb el proveïdor actual. Si no escau, tanca la conversa amb respecte.</p>"
+        },
+        {
+          "id": "checklist",
+          "h": "Llista de qualificació d’una conversa prèvia a l’obra",
+          "body": "<ol><li>Immoble, propietari o operador i zona.</li><li>Abast d’acord amb experiència i capacitat.</li><li>Fase: estudi, disseny, licitació, adjudicació o absència de projecte.</li><li>Interlocutor i via autoritzada de contractació.</li><li>Necessitat i termini indicats pel comprador; pressupost només si el declara.</li><li>Pas següent explícit: reunió, homologació o visita autoritzada.</li></ol><p>Anota les referències i l’assistència per separat. Una invitació a licitar o un pressupost no és un contracte.</p>"
+        },
+        {
+          "id": "measurement",
+          "h": "Mesura l’evolució comercial",
+          "body": "<p>Registra comptes aptes contactats, respostes pertinents, reunions celebrades i qualificades, invitacions a licitar, ofertes i contribució d’obres guanyades. Exemple aritmètic: 300 comptes, 6 reunions celebrades i 2 invitacions equivalen al 2% i 0,67%, respectivament. És un supòsit, no rendiment esperat. Avalua el cicle real i la capacitat de l’equip. Les bases de dades, referències i prospecció gestionada tenen funcions diferents.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "On puc trobar projectes comercials en fases inicials?",
+          "answer": "En anuncis de propietaris, permisos, notícies i referències professionals. Confirma la necessitat i la via permesa de contractació."
+        },
+        {
+          "question": "Amb qui he de contactar?",
+          "answer": "Amb la persona responsable d’instal·lacions, inversió o desenvolupament. Verifica qui decideix i com se seleccionen els contractistes."
+        },
+        {
+          "question": "Com puc aconseguir obres sense licitació?",
+          "answer": "Alguns propietaris privats seleccionen per qualificacions o propostes integrals. Respecta sempre els procediments aplicables."
+        },
+        {
+          "question": "N’hi ha prou amb una base de dades de projectes?",
+          "answer": "No. Aporta indicis, no garanteix elegibilitat, reunió, pressupost ni contracte."
+        }
+      ]
+    }
+  ]
+}
